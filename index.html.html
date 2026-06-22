@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenis Pekerjaan di Indonesia – Bahan Ajar IPS Kelas 4 SD</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   DESIGN SYSTEM
+   Palette: Deep navy + warm gold + fresh teal
+   Signature: Tilted section cards + emoji-map
+═══════════════════════════════════════════ */
+:root{
+  --navy:#0D1B2A;
+  --navy2:#1A2E45;
+  --navy3:#243B55;
+  --gold:#F5A623;
+  --gold2:#FFC96F;
+  --teal:#00B4A0;
+  --teal2:#D0F5F1;
+  --cream:#FFFDF6;
+  --slate:#4A5568;
+  --muted:#8A97A8;
+  --border:#E8EAF0;
+  --white:#FFFFFF;
+  --red:#E74C3C;
+  --green:#27AE60;
+  --purple:#8B5CF6;
+  --orange:#F97316;
+  --pink:#EC4899;
+  --blue:#3B82F6;
+  --sh1:0 4px 24px rgba(13,27,42,0.10);
+  --sh2:0 12px 48px rgba(13,27,42,0.16);
+  --r:14px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Sora',sans-serif;background:var(--cream);color:var(--navy);overflow-x:hidden}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#f0f0f0}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:6px}
+
+/* ═══════ COVER ═══════ */
+#cover{
+  min-height:100vh;
+  background:var(--navy);
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:40px 24px;text-align:center;
+  position:relative;overflow:hidden;
+}
+#cover::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 60% at 15% 20%,rgba(0,180,160,0.18) 0%,transparent 70%),
+    radial-gradient(ellipse 50% 50% at 85% 80%,rgba(245,166,35,0.15) 0%,transparent 70%);
+}
+.cover-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.cover-eyebrow{
+  font-size:11px;letter-spacing:3px;font-weight:600;
+  color:var(--teal);text-transform:uppercase;
+  border:1px solid rgba(0,180,160,0.4);
+  padding:6px 18px;border-radius:50px;
+  margin-bottom:28px;position:relative;
+}
+.cover-h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(36px,7vw,80px);
+  font-weight:900;color:#fff;
+  line-height:1.05;margin-bottom:12px;
+  position:relative;
+}
+.cover-h1 em{color:var(--gold);font-style:normal}
+.cover-sub{
+  font-size:clamp(14px,2vw,18px);
+  color:rgba(255,255,255,0.65);
+  font-weight:400;margin-bottom:40px;
+  position:relative;max-width:500px;
+}
+.cover-chips{
+  display:flex;gap:10px;flex-wrap:wrap;
+  justify-content:center;margin-bottom:44px;
+  position:relative;
+}
+.cover-chip{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.18);
+  color:rgba(255,255,255,0.85);
+  padding:7px 18px;border-radius:50px;
+  font-size:13px;font-weight:500;
+}
+.cover-meta{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;max-width:560px;width:100%;
+  margin-bottom:40px;position:relative;
+}
+.meta-field{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:12px;padding:12px 16px;text-align:left;
+}
+.meta-field label{
+  display:block;font-size:10px;letter-spacing:1.5px;
+  color:var(--teal);font-weight:600;text-transform:uppercase;
+  margin-bottom:5px;
+}
+.meta-field input{
+  background:transparent;border:none;
+  border-bottom:1px solid rgba(255,255,255,0.25);
+  color:#fff;font-family:'Sora',sans-serif;
+  font-size:13px;font-weight:500;width:100%;
+  outline:none;padding:2px 0;
+}
+.meta-field input::placeholder{color:rgba(255,255,255,0.3)}
+.start-btn{
+  position:relative;
+  background:var(--gold);color:var(--navy);
+  border:none;border-radius:50px;
+  padding:17px 52px;
+  font-family:'Sora',sans-serif;font-size:16px;font-weight:700;
+  cursor:pointer;letter-spacing:0.5px;
+  box-shadow:0 6px 0 #C47D00,0 16px 40px rgba(245,166,35,0.4);
+  transition:all 0.2s;
+}
+.start-btn:hover{transform:translateY(-3px);box-shadow:0 10px 0 #C47D00,0 20px 40px rgba(245,166,35,0.5)}
+.start-btn:active{transform:translateY(2px);box-shadow:0 2px 0 #C47D00}
+.floating-emojis{
+  position:absolute;inset:0;pointer-events:none;overflow:hidden;
+}
+.fe{position:absolute;font-size:28px;opacity:0.12;animation:fe-float 8s ease-in-out infinite}
+@keyframes fe-float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-20px) rotate(10deg)}}
+
+/* ═══════ APP SHELL ═══════ */
+#app{display:none}
+
+/* ── TOPBAR ── */
+.topbar{
+  position:sticky;top:0;z-index:200;
+  background:var(--navy);
+  padding:0 20px;
+  display:flex;align-items:center;gap:16px;
+  height:58px;
+  box-shadow:0 2px 20px rgba(13,27,42,0.3);
+}
+.topbar-logo{
+  font-family:'Playfair Display',serif;
+  font-size:17px;font-weight:700;color:var(--gold);
+  white-space:nowrap;flex-shrink:0;
+}
+.tabs{
+  display:flex;gap:4px;overflow-x:auto;
+  scrollbar-width:none;flex:1;
+}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  padding:8px 16px;border-radius:8px;
+  background:transparent;border:none;
+  color:rgba(255,255,255,0.55);
+  font-family:'Sora',sans-serif;font-size:12px;font-weight:600;
+  cursor:pointer;white-space:nowrap;
+  transition:all 0.2s;letter-spacing:0.3px;
+}
+.tab:hover{color:#fff;background:rgba(255,255,255,0.08)}
+.tab.active{background:var(--teal);color:#fff}
+.prog-wrap{flex-shrink:0;display:flex;align-items:center;gap:10px}
+.prog-label{font-size:11px;color:rgba(255,255,255,0.5);font-weight:600;white-space:nowrap}
+.prog-track{width:90px;height:5px;background:rgba(255,255,255,0.12);border-radius:5px}
+.prog-fill{height:100%;border-radius:5px;background:var(--gold);transition:width 0.5s ease}
+
+/* ═══════ PAGES ═══════ */
+.page{display:none;padding:36px 20px 80px;max-width:920px;margin:0 auto}
+.page.active{display:block;animation:pageIn 0.35s ease}
+@keyframes pageIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── SECTION HEADER ── */
+.pg-header{
+  border-radius:20px;padding:32px;margin-bottom:28px;
+  position:relative;overflow:hidden;
+}
+.pg-eyebrow{
+  font-size:11px;letter-spacing:2.5px;font-weight:700;
+  text-transform:uppercase;opacity:0.75;margin-bottom:8px;
+}
+.pg-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(26px,5vw,38px);font-weight:900;
+  line-height:1.15;margin-bottom:8px;
+}
+.pg-desc{font-size:14px;line-height:1.7;opacity:0.85;max-width:600px}
+.pg-deco{
+  position:absolute;right:28px;top:50%;
+  transform:translateY(-50%);
+  font-size:72px;opacity:0.18;pointer-events:none;
+}
+.hdr-navy{background:var(--navy);color:#fff}
+.hdr-teal{background:linear-gradient(135deg,var(--teal),#007A70);color:#fff}
+.hdr-gold{background:linear-gradient(135deg,var(--gold),#E08800);color:var(--navy)}
+.hdr-purple{background:linear-gradient(135deg,var(--purple),#5B21B6);color:#fff}
+.hdr-orange{background:linear-gradient(135deg,var(--orange),#C2410C);color:#fff}
+.hdr-pink{background:linear-gradient(135deg,var(--pink),#9D174D);color:#fff}
+.hdr-blue{background:linear-gradient(135deg,var(--blue),#1D4ED8);color:#fff}
+.hdr-green{background:linear-gradient(135deg,var(--green),#166534);color:#fff}
+
+/* ── CARDS ── */
+.card{
+  background:#fff;border-radius:var(--r);
+  padding:24px;box-shadow:var(--sh1);
+  border:1px solid var(--border);margin-bottom:18px;
+}
+.card-title{
+  font-family:'Playfair Display',serif;
+  font-size:18px;font-weight:700;
+  margin-bottom:14px;display:flex;align-items:center;gap:10px;color:var(--navy);
+}
+.card-title .ico{font-size:22px}
+
+/* ── TYPOGRAPHY ── */
+.body-text{font-size:14px;line-height:1.8;color:var(--slate)}
+.highlight{
+  background:linear-gradient(135deg,#FFF8E1,#FFFDE7);
+  border-left:4px solid var(--gold);
+  border-radius:0 10px 10px 0;
+  padding:14px 16px;margin:12px 0;
+  font-size:14px;line-height:1.7;color:#5A4100;font-weight:500;
+}
+.info-box{
+  border-radius:12px;padding:16px 18px;
+  font-size:13px;line-height:1.7;font-weight:500;margin:12px 0;
+}
+.info-teal{background:var(--teal2);color:#006B61;border:1px solid rgba(0,180,160,0.3)}
+.info-gold{background:#FFF4DC;color:#7A5000;border:1px solid rgba(245,166,35,0.35)}
+.info-red{background:#FEF2F2;color:#7F1D1D;border:1px solid rgba(231,76,60,0.25)}
+
+/* ── PROFESI GRID ── */
+.profesi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+.prof-card{
+  background:#fff;border-radius:16px;
+  padding:18px 12px;text-align:center;
+  box-shadow:var(--sh1);border:2px solid var(--border);
+  cursor:pointer;transition:all 0.22s;position:relative;overflow:hidden;
+}
+.prof-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px}
+.prof-card:hover{transform:translateY(-5px);box-shadow:var(--sh2)}
+.prof-emoji{font-size:44px;display:block;margin-bottom:8px}
+.prof-name{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.prof-tag{
+  display:inline-block;padding:2px 10px;
+  border-radius:50px;font-size:11px;font-weight:700;
+}
+.cat-produksi::before{background:var(--green)}
+.cat-distribusi::before{background:var(--blue)}
+.cat-jasa::before{background:var(--orange)}
+.cat-pemerintah::before{background:var(--purple)}
+.tag-produksi{background:#D1FAE5;color:#065F46}
+.tag-distribusi{background:#DBEAFE;color:#1E3A8A}
+.tag-jasa{background:#FFEDD5;color:#9A3412}
+.tag-pemerintah{background:#EDE9FE;color:#4C1D95}
+
+/* ── FILTER ── */
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filt{
+  padding:8px 18px;border-radius:50px;
+  border:2px solid;font-weight:700;font-size:12px;
+  cursor:pointer;transition:all 0.2s;
+  font-family:'Sora',sans-serif;background:#fff;
+  letter-spacing:0.3px;
+}
+.filt.on,.filt:hover{color:#fff}
+.filt-all{border-color:#888;color:#555}.filt-all.on,.filt-all:hover{background:#555}
+.filt-produksi{border-color:var(--green);color:var(--green)}.filt-produksi.on,.filt-produksi:hover{background:var(--green)}
+.filt-distribusi{border-color:var(--blue);color:var(--blue)}.filt-distribusi.on,.filt-distribusi:hover{background:var(--blue)}
+.filt-jasa{border-color:var(--orange);color:var(--orange)}.filt-jasa.on,.filt-jasa:hover{background:var(--orange)}
+.filt-pemerintah{border-color:var(--purple);color:var(--purple)}.filt-pemerintah.on,.filt-pemerintah:hover{background:var(--purple)}
+
+/* ── MODAL ── */
+.modal-bg{
+  display:none;position:fixed;inset:0;
+  background:rgba(13,27,42,0.65);backdrop-filter:blur(4px);
+  z-index:999;align-items:center;justify-content:center;padding:20px;
+}
+.modal-bg.open{display:flex}
+.modal{
+  background:#fff;border-radius:22px;
+  padding:32px;max-width:500px;width:100%;
+  position:relative;animation:modalPop 0.3s cubic-bezier(0.34,1.56,0.64,1);
+  max-height:90vh;overflow-y:auto;
+}
+@keyframes modalPop{from{transform:scale(0.75);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-close{
+  position:absolute;top:14px;right:16px;
+  background:#F0F0F0;border:none;border-radius:50%;
+  width:32px;height:32px;font-size:16px;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+.modal-emoji{font-size:70px;text-align:center;display:block;margin-bottom:12px}
+.modal-name{
+  font-family:'Playfair Display',serif;font-size:26px;
+  font-weight:800;text-align:center;margin-bottom:18px;color:var(--navy);
+}
+.modal-row{
+  background:#F8F9FC;border-radius:10px;
+  padding:12px 14px;margin-bottom:10px;
+}
+.modal-row strong{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.modal-row p{font-size:13px;font-weight:500;color:var(--navy);line-height:1.6}
+
+/* ── EKONOMI FLOW ── */
+.flow-wrap{
+  display:flex;align-items:stretch;
+  gap:0;flex-wrap:wrap;justify-content:center;margin:16px 0;
+}
+.flow-box{
+  flex:1;min-width:180px;background:#fff;
+  border-radius:16px;padding:24px 16px;
+  text-align:center;box-shadow:var(--sh1);
+  border:2px solid var(--border);
+}
+.flow-ico{font-size:48px;margin-bottom:10px;display:block}
+.flow-lbl{
+  font-family:'Playfair Display',serif;
+  font-size:18px;font-weight:800;margin-bottom:8px;
+}
+.flow-desc{font-size:12px;color:var(--slate);line-height:1.6}
+.flow-exs{margin-top:10px;display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.flow-ex{
+  background:#F0F0F0;padding:3px 10px;
+  border-radius:50px;font-size:11px;font-weight:600;color:#555;
+}
+.flow-arrow{
+  display:flex;align-items:center;
+  padding:0 8px;font-size:26px;color:#CCC;
+}
+
+/* ── MATERI ACCORDION ── */
+.accordion{margin-bottom:10px}
+.acc-head{
+  background:#fff;border:1px solid var(--border);
+  border-radius:12px;padding:16px 20px;
+  cursor:pointer;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;
+  transition:all 0.2s;box-shadow:var(--sh1);
+}
+.acc-head:hover{border-color:var(--teal);background:#F9FFFE}
+.acc-head.open{border-color:var(--teal);border-radius:12px 12px 0 0;border-bottom:none}
+.acc-head-left{display:flex;align-items:center;gap:12px}
+.acc-num{
+  width:32px;height:32px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;color:#fff;flex-shrink:0;
+}
+.acc-lbl{font-size:15px;font-weight:700;color:var(--navy)}
+.acc-arrow{font-size:18px;color:var(--muted);transition:transform 0.25s}
+.acc-head.open .acc-arrow{transform:rotate(180deg)}
+.acc-body{
+  display:none;background:#fff;
+  border:1px solid var(--teal);border-top:none;
+  border-radius:0 0 12px 12px;padding:20px;
+  font-size:14px;line-height:1.8;color:var(--slate);
+}
+.acc-body.open{display:block}
+.acc-body ul{padding-left:20px;margin-top:8px}
+.acc-body li{margin-bottom:6px}
+.acc-body strong{color:var(--navy)}
+
+/* ── TABLE ── */
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{padding:12px 14px;font-weight:700;font-size:11px;letter-spacing:0.8px;text-transform:uppercase;text-align:left}
+.tbl td{padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.55}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:nth-child(even){background:#FAFBFF}
+
+/* ── KUIS ── */
+.kuis-hdr{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  border-radius:18px;padding:26px;
+  color:#fff;text-align:center;margin-bottom:24px;
+}
+.kuis-hdr h2{
+  font-family:'Playfair Display',serif;
+  font-size:26px;font-weight:800;margin-bottom:8px;
+}
+.kuis-stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.kuis-stat{
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);
+  padding:6px 16px;border-radius:50px;
+  font-size:13px;font-weight:600;
+}
+.q-card{
+  background:#fff;border-radius:16px;
+  padding:26px;box-shadow:var(--sh1);
+  border:1px solid var(--border);margin-bottom:16px;
+}
+.q-meta{
+  font-size:11px;font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--muted);margin-bottom:10px;
+}
+.q-emoji{font-size:38px;display:block;margin-bottom:8px}
+.q-text{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:20px;line-height:1.4}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{
+  padding:13px 16px;border-radius:12px;
+  border:2px solid var(--border);background:#FAFBFF;
+  font-family:'Sora',sans-serif;font-weight:600;font-size:13px;
+  cursor:pointer;transition:all 0.2s;text-align:left;
+  display:flex;align-items:center;gap:10px;
+  color:var(--navy);
+}
+.opt:hover:not(:disabled){border-color:var(--teal);background:var(--teal2)}
+.opt.correct{border-color:var(--green)!important;background:#D1FAE5!important;color:#065F46!important}
+.opt.wrong{border-color:var(--red)!important;background:#FEF2F2!important;color:#7F1D1D!important}
+.opt:disabled{cursor:default}
+.opt-icon{width:28px;height:28px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;color:#fff;flex-shrink:0}
+.explain{
+  background:#F0FDF4;border-left:4px solid var(--green);
+  border-radius:0 10px 10px 0;padding:12px 14px;
+  margin-top:14px;font-size:13px;font-weight:600;
+  color:#065F46;display:none;line-height:1.6;
+}
+.explain.show{display:block}
+.explain.wrong-exp{background:#FFF8F0;border-left-color:var(--orange);color:#7C3A00}
+.score-panel{
+  background:linear-gradient(135deg,var(--teal),#005A52);
+  border-radius:20px;padding:36px;
+  text-align:center;color:#fff;display:none;
+}
+.score-panel.show{display:block}
+.score-big{
+  font-family:'Playfair Display',serif;
+  font-size:80px;font-weight:900;line-height:1;
+}
+.stars-row{font-size:40px;margin:12px 0}
+.score-msg{font-size:16px;opacity:0.9;margin-bottom:20px}
+
+/* ── LATIHAN ── */
+.latihan-card{
+  background:#fff;border-radius:var(--r);
+  padding:24px;box-shadow:var(--sh1);
+  border:1px solid var(--border);margin-bottom:18px;
+  border-top:5px solid;
+}
+.lk-steps{margin-top:12px}
+.lk-step{
+  display:flex;align-items:flex-start;gap:12px;
+  margin-bottom:12px;font-size:13px;color:var(--slate);line-height:1.6;
+}
+.lk-snum{
+  min-width:26px;height:26px;border-radius:7px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;color:#fff;flex-shrink:0;
+}
+textarea,input[type=text]{
+  width:100%;
+  border:2px solid var(--border);border-radius:10px;
+  padding:11px 14px;font-family:'Sora',sans-serif;
+  font-size:13px;font-weight:500;resize:vertical;
+  transition:border-color 0.2s;background:#FAFBFF;color:var(--navy);
+}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--teal);background:#fff}
+.fl{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;display:block;letter-spacing:0.3px}
+.fg{margin-bottom:14px}
+
+/* ── EVALUASI ── */
+.eval-intro{
+  background:linear-gradient(135deg,var(--navy),var(--navy3));
+  border-radius:18px;padding:28px;color:#fff;margin-bottom:24px;text-align:center;
+}
+.eval-timer{
+  font-family:'JetBrains Mono',monospace;
+  font-size:42px;font-weight:600;
+  color:var(--gold);margin:8px 0;
+  letter-spacing:2px;
+}
+.eval-card{
+  background:#fff;border-radius:var(--r);
+  padding:24px;box-shadow:var(--sh1);
+  border:1px solid var(--border);margin-bottom:14px;
+}
+.eval-qnum{
+  font-size:11px;font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--muted);margin-bottom:8px;
+}
+.eval-qtext{
+  font-size:16px;font-weight:700;color:var(--navy);
+  margin-bottom:16px;line-height:1.45;
+}
+.eval-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.eval-opt{
+  padding:12px 14px;border-radius:10px;
+  border:2px solid var(--border);background:#FAFBFF;
+  font-family:'Sora',sans-serif;font-weight:600;font-size:13px;
+  cursor:pointer;transition:all 0.2s;text-align:left;color:var(--navy);
+  display:flex;align-items:center;gap:8px;
+}
+.eval-opt:hover:not(.locked){border-color:var(--teal);background:var(--teal2)}
+.eval-opt.chosen{border-color:var(--teal);background:var(--teal2);color:#006B61}
+.eval-opt.ev-correct{border-color:var(--green)!important;background:#D1FAE5!important;color:#065F46!important}
+.eval-opt.ev-wrong{border-color:var(--red)!important;background:#FEF2F2!important;color:#7F1D1D!important}
+.eval-opt.locked{cursor:default}
+
+/* ── MATERI VISUAL ── */
+.peta-wrap{
+  background:linear-gradient(160deg,#E8F8F6,#F0F9FF);
+  border:2px solid rgba(0,180,160,0.25);
+  border-radius:18px;padding:24px;margin:16px 0;
+}
+.peta-center{
+  background:var(--navy);color:#fff;
+  border-radius:50px;padding:14px 36px;
+  font-family:'Playfair Display',serif;font-size:20px;font-weight:800;
+  text-align:center;margin:0 auto 24px;max-width:300px;
+}
+.peta-branches{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;
+}
+.peta-branch{border-radius:14px;padding:16px;border:2px solid}
+.peta-branch h4{font-size:15px;font-weight:800;margin-bottom:10px}
+.peta-branch ul{font-size:13px;color:var(--slate);padding-left:16px;line-height:1.8}
+
+/* ── REFLEKSI ── */
+.star-row{display:flex;gap:8px;font-size:30px;cursor:pointer;margin-bottom:14px}
+.star-item{transition:transform 0.15s;color:#DDD}
+.star-item.lit{color:var(--gold)}
+.star-item:hover{transform:scale(1.25)}
+.penilaian-item{
+  border:1px solid var(--border);border-radius:12px;
+  padding:14px;margin-bottom:10px;
+}
+.penilaian-item p{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:10px}
+.peni-opts{display:flex;gap:8px;flex-wrap:wrap}
+.peni-opt{
+  padding:6px 16px;border-radius:50px;
+  border:2px solid var(--border);
+  font-size:12px;font-weight:700;cursor:pointer;
+  transition:all 0.2s;font-family:'Sora',sans-serif;
+  background:#fff;color:var(--slate);
+}
+.peni-opt.chosen{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* ── REKAP ── */
+.rekap-hero{
+  background:linear-gradient(135deg,var(--navy),var(--purple));
+  border-radius:22px;padding:36px;text-align:center;color:#fff;margin-bottom:24px;
+}
+.rekap-trophy{font-size:64px;margin-bottom:10px}
+.rekap-name{
+  font-family:'Playfair Display',serif;font-size:26px;font-weight:800;margin-bottom:4px;
+}
+.rekap-badge{
+  display:inline-block;
+  background:rgba(255,255,255,0.15);
+  border:1.5px solid rgba(255,255,255,0.35);
+  padding:8px 24px;border-radius:50px;
+  font-size:15px;font-weight:700;margin-top:12px;
+}
+.rekap-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;
+}
+.rekap-item{
+  border-radius:14px;padding:18px;text-align:center;border:2px solid;
+}
+.rekap-item .ri-ico{font-size:28px;margin-bottom:8px}
+.rekap-item .ri-lbl{font-size:12px;font-weight:700}
+
+/* ── BUTTONS ── */
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  padding:12px 28px;border-radius:50px;border:none;
+  font-family:'Sora',sans-serif;font-weight:700;font-size:14px;
+  cursor:pointer;transition:all 0.2s;letter-spacing:0.3px;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-outline{background:transparent;border:2px solid var(--border);color:var(--navy)}
+.btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+.btn-green{background:var(--green);color:#fff}
+.btn-purple{background:var(--purple);color:#fff}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-red{background:var(--red);color:#fff}
+
+/* ── TOAST ── */
+.toast{
+  position:fixed;bottom:26px;right:26px;
+  background:var(--navy);color:#fff;
+  padding:13px 22px;border-radius:12px;
+  font-size:13px;font-weight:700;
+  box-shadow:var(--sh2);
+  transform:translateY(80px);opacity:0;
+  transition:all 0.35s cubic-bezier(0.34,1.56,0.64,1);
+  z-index:9999;max-width:280px;border-left:4px solid var(--gold);
+}
+.toast.show{transform:translateY(0);opacity:1}
+
+/* ── TP CHIPS ── */
+.tp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.tp-chip{
+  background:#fff;border-radius:12px;
+  padding:14px 16px;box-shadow:var(--sh1);
+  border:1px solid var(--border);
+  display:flex;align-items:flex-start;gap:10px;
+  transition:transform 0.2s;
+}
+.tp-chip:hover{transform:translateY(-3px)}
+.tp-n{
+  min-width:28px;height:28px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;color:#fff;flex-shrink:0;
+}
+.tp-t{font-size:13px;font-weight:600;color:var(--slate);line-height:1.5}
+
+/* ── CERITA ── */
+.cerita-box{
+  background:linear-gradient(135deg,#FFFBF0,#FFF5E0);
+  border:2px solid rgba(245,166,35,0.35);
+  border-radius:16px;padding:22px;
+  font-size:14px;line-height:1.9;color:#5A4100;margin:14px 0;
+}
+.cerita-box .narasi{font-style:italic;margin-bottom:14px}
+
+/* ── RADIO ── */
+.radio-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ropt{
+  display:flex;align-items:center;gap:7px;
+  background:#F5F5F5;border:2px solid var(--border);
+  border-radius:50px;padding:7px 16px;
+  cursor:pointer;font-size:13px;font-weight:600;transition:all 0.2s;
+}
+.ropt input{display:none}
+.ropt:has(input:checked){background:var(--teal2);border-color:var(--teal);color:#006B61}
+.rdot{width:14px;height:14px;border-radius:50%;border:2px solid #ccc;flex-shrink:0;transition:all 0.2s}
+.ropt:has(input:checked) .rdot{background:var(--teal);border-color:var(--teal)}
+
+/* ── STAT BOX ── */
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:20px}
+.stat-box{
+  background:#fff;border-radius:14px;padding:20px 16px;
+  text-align:center;box-shadow:var(--sh1);border:1px solid var(--border);
+}
+.stat-num{
+  font-family:'Playfair Display',serif;
+  font-size:34px;font-weight:900;
+}
+.stat-lbl{font-size:12px;font-weight:600;color:var(--muted);margin-top:2px}
+
+/* ── RESPONSIVE ── */
+@media(max-width:600px){
+  .opts,.eval-opts{grid-template-columns:1fr}
+  .flow-wrap{flex-direction:column}
+  .flow-arrow{transform:rotate(90deg);justify-content:center}
+  .topbar{height:auto;padding:10px 16px;flex-wrap:wrap}
+  .tabs{width:100%}
+  .prog-wrap{display:none}
+}
+
+/* ── PRINT ── */
+@media print{
+  .topbar,.toast,.modal-bg{display:none!important}
+  .page{display:block!important}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════ COVER ═══════════════════ -->
+<div id="cover">
+  <div class="cover-grid"></div>
+  <div class="floating-emojis" id="fEmojis"></div>
+
+  <div class="cover-eyebrow">📚 Bahan Ajar IPS Digital · Kelas 4 SD</div>
+  <h1 class="cover-h1">Jenis <em>Pekerjaan</em><br>di Indonesia</h1>
+  <p class="cover-sub">Belajar mengenal profesi, kegiatan ekonomi, dan menghargai semua jenis pekerjaan di sekitar kita.</p>
+
+  <div class="cover-chips">
+    <span class="cover-chip">🎯 7 Tujuan Pembelajaran</span>
+    <span class="cover-chip">📖 Materi Lengkap</span>
+    <span class="cover-chip">🎮 Kuis Interaktif</span>
+    <span class="cover-chip">📝 Latihan & Evaluasi</span>
+    <span class="cover-chip">🏠 Bisa di Rumah</span>
+    <span class="cover-chip">📽️ Siap Proyektor</span>
+  </div>
+
+  <div class="cover-meta">
+    <div class="meta-field"><label>Nama Siswa</label><input type="text" id="inp-nama" placeholder="Nama lengkapmu..."></div>
+    <div class="meta-field"><label>Kelas / No. Absen</label><input type="text" id="inp-kelas" placeholder="Contoh: 4A / 15"></div>
+    <div class="meta-field"><label>Nama Sekolah</label><input type="text" id="inp-sekolah" placeholder="SD-mu..."></div>
+    <div class="meta-field"><label>Tanggal</label><input type="text" id="inp-tgl" placeholder="..."></div>
+  </div>
+
+  <button class="start-btn" onclick="startApp()">🚀 Mulai Belajar</button>
+</div>
+
+<!-- ═══════════════════ APP ═══════════════════ -->
+<div id="app">
+  <div class="topbar">
+    <div class="topbar-logo">🌏 IPS Kelas 4</div>
+    <div class="tabs" id="tab-list">
+      <button class="tab active" onclick="goPage(0)">🏠 CP &amp; Tujuan</button>
+      <button class="tab" onclick="goPage(1)">📖 Materi</button>
+      <button class="tab" onclick="goPage(2)">👷 Profesi</button>
+      <button class="tab" onclick="goPage(3)">💰 Ekonomi</button>
+      <button class="tab" onclick="goPage(4)">🎮 Kuis</button>
+      <button class="tab" onclick="goPage(5)">✏️ Latihan</button>
+      <button class="tab" onclick="goPage(6)">📝 Evaluasi</button>
+      <button class="tab" onclick="goPage(7)">🌟 Refleksi</button>
+    </div>
+    <div class="prog-wrap">
+      <span class="prog-label">Progres</span>
+      <div class="prog-track"><div class="prog-fill" id="prog" style="width:12%"></div></div>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 0: CP & TUJUAN ══════ -->
+  <div class="page active" id="pg-0">
+    <div class="pg-header hdr-navy">
+      <div class="pg-eyebrow">Landasan Pembelajaran</div>
+      <div class="pg-title">Capaian &amp; Tujuan Pembelajaran</div>
+      <div class="pg-desc">Panduan belajar yang memastikan kamu mencapai kompetensi yang diharapkan dalam materi Jenis Pekerjaan di Indonesia.</div>
+      <div class="pg-deco">🎯</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">📋</span> Capaian Pembelajaran (CP)</div>
+      <div class="highlight">
+        Peserta didik mampu <strong>mengenal berbagai jenis pekerjaan dan profesi</strong> yang ada di lingkungan sekitar serta memahami hubungan pekerjaan dengan kegiatan ekonomi masyarakat. Peserta didik juga mampu <strong>menjelaskan peran setiap pekerjaan</strong> dalam memenuhi kebutuhan hidup serta <strong>menunjukkan sikap menghargai</strong> berbagai profesi.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">✅</span> Tujuan Pembelajaran (TP)</div>
+      <div class="tp-grid" id="tp-grid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">🗺️</span> Peta Materi</div>
+      <div class="peta-wrap">
+        <div class="peta-center">🌏 Jenis Pekerjaan di Indonesia</div>
+        <div class="peta-branches">
+          <div class="peta-branch" style="border-color:var(--green);background:#F0FDF4">
+            <h4 style="color:var(--green)">🏭 Produksi</h4>
+            <ul><li>Petani</li><li>Nelayan</li><li>Pengrajin</li><li>Buruh Pabrik</li><li>Koki</li></ul>
+          </div>
+          <div class="peta-branch" style="border-color:var(--blue);background:#EFF6FF">
+            <h4 style="color:var(--blue)">🚚 Distribusi</h4>
+            <ul><li>Pedagang</li><li>Kurir</li><li>Supir Truk</li><li>Agen</li><li>Ekspedisi</li></ul>
+          </div>
+          <div class="peta-branch" style="border-color:var(--orange);background:#FFF7ED">
+            <h4 style="color:var(--orange)">🤝 Jasa</h4>
+            <ul><li>Dokter</li><li>Guru</li><li>Montir</li><li>Arsitek</li><li>Pilot</li></ul>
+          </div>
+          <div class="peta-branch" style="border-color:var(--purple);background:#F5F3FF">
+            <h4 style="color:var(--purple)">🏛️ Pemerintah</h4>
+            <ul><li>Polisi</li><li>TNI</li><li>Hakim</li><li>Guru PNS</li><li>Perawat RS</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-box"><div class="stat-num" style="color:var(--teal)">20+</div><div class="stat-lbl">Profesi Dipelajari</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--gold)">7</div><div class="stat-lbl">Tujuan Pembelajaran</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--purple)">15</div><div class="stat-lbl">Soal Kuis & Evaluasi</div></div>
+      <div class="stat-box"><div class="stat-num" style="color:var(--orange)">6</div><div class="stat-lbl">Aktivitas Latihan</div></div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-teal" onclick="goPage(1)">Mulai Belajar Materi ➡</button>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 1: MATERI ══════ -->
+  <div class="page" id="pg-1">
+    <div class="pg-header hdr-teal">
+      <div class="pg-eyebrow">Materi Utama</div>
+      <div class="pg-title">Mengenal Jenis Pekerjaan di Indonesia</div>
+      <div class="pg-desc">Pelajari dengan seksama setiap materi berikut. Klik judul untuk membuka penjelasannya!</div>
+      <div class="pg-deco">📖</div>
+    </div>
+
+    <div class="info-box info-teal">
+      💡 <strong>Petunjuk:</strong> Klik setiap judul materi untuk membaca penjelasannya. Pelajari semua bagian sebelum mengerjakan kuis!
+    </div>
+
+    <!-- Accordion Materi -->
+    <div id="accordions"></div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">📰</span> Bacaan: Kisah Keluarga Pak Budi</div>
+      <div class="cerita-box">
+        <div class="narasi">Setiap pagi, <strong>Pak Budi</strong> berangkat ke sawahnya. Ia adalah seorang <strong>petani padi</strong> yang rajin. Hasil panennya dijual kepada <strong>Pak Hendra, seorang pengepul</strong>, yang kemudian mendistribusikan beras ke berbagai toko dan pasar di kota.</div>
+        <div class="narasi">Di rumah sakit dekat desa, <strong>Bu Sari bekerja sebagai perawat</strong>. Setiap hari ia merawat pasien dengan penuh kasih sayang. Anaknya, <strong>Dani, bercita-cita jadi dokter</strong> agar bisa membantu lebih banyak orang.</div>
+        <div class="narasi"><strong>Om Rudi adalah seorang montir</strong>. Bengkelnya selalu ramai karena ia bekerja jujur dan teliti. Ia memastikan kendaraan warga tetap aman digunakan.</div>
+        <strong>🔍 Dari cerita ini, kita melihat bahwa setiap pekerjaan saling berhubungan dan sama-sama dibutuhkan masyarakat!</strong>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goPage(0)">⬅ Kembali</button>
+      <button class="btn btn-teal" onclick="goPage(2)">Lihat Profesi ➡</button>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 2: PROFESI ══════ -->
+  <div class="page" id="pg-2">
+    <div class="pg-header hdr-gold">
+      <div class="pg-eyebrow">Ensiklopedia Profesi</div>
+      <div class="pg-title">Mengenal Berbagai Profesi</div>
+      <div class="pg-desc">Klik kartu profesi untuk mengetahui detail lengkapnya. Gunakan filter untuk mengelompokkan!</div>
+      <div class="pg-deco">👷</div>
+    </div>
+
+    <div class="filter-row">
+      <button class="filt filt-all on" onclick="filterProf('semua',this)">🌈 Semua</button>
+      <button class="filt filt-produksi" onclick="filterProf('produksi',this)">🏭 Produksi</button>
+      <button class="filt filt-distribusi" onclick="filterProf('distribusi',this)">🚚 Distribusi</button>
+      <button class="filt filt-jasa" onclick="filterProf('jasa',this)">🤝 Jasa</button>
+      <button class="filt filt-pemerintah" onclick="filterProf('pemerintah',this)">🏛️ Pemerintah</button>
+    </div>
+
+    <div class="profesi-grid" id="profesi-grid"></div>
+
+    <div class="btn-row" style="margin-top:24px">
+      <button class="btn btn-outline" onclick="goPage(1)">⬅ Kembali</button>
+      <button class="btn btn-gold" onclick="goPage(3)">Pelajari Kegiatan Ekonomi ➡</button>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 3: EKONOMI ══════ -->
+  <div class="page" id="pg-3">
+    <div class="pg-header hdr-green">
+      <div class="pg-eyebrow">Kegiatan Ekonomi</div>
+      <div class="pg-title">Pekerjaan &amp; Kegiatan Ekonomi</div>
+      <div class="pg-desc">Pahami bagaimana setiap pekerjaan berperan dalam roda perekonomian masyarakat Indonesia.</div>
+      <div class="pg-deco">💰</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">🔄</span> Siklus Kegiatan Ekonomi</div>
+      <div class="flow-wrap">
+        <div class="flow-box">
+          <span class="flow-ico">🏭</span>
+          <div class="flow-lbl" style="color:var(--green)">PRODUKSI</div>
+          <div class="flow-desc">Kegiatan <strong>membuat/menghasilkan</strong> barang & jasa</div>
+          <div class="flow-exs">
+            <span class="flow-ex">👨‍🌾 Petani</span><span class="flow-ex">👩‍🍳 Koki</span>
+            <span class="flow-ex">🐟 Nelayan</span><span class="flow-ex">🪵 Pengrajin</span>
+          </div>
+        </div>
+        <div class="flow-arrow">➡️</div>
+        <div class="flow-box">
+          <span class="flow-ico">🚚</span>
+          <div class="flow-lbl" style="color:var(--blue)">DISTRIBUSI</div>
+          <div class="flow-desc">Kegiatan <strong>menyalurkan</strong> barang dari produsen ke konsumen</div>
+          <div class="flow-exs">
+            <span class="flow-ex">🧑‍💼 Pedagang</span><span class="flow-ex">🚚 Kurir</span>
+            <span class="flow-ex">🏪 Toko</span><span class="flow-ex">📦 Agen</span>
+          </div>
+        </div>
+        <div class="flow-arrow">➡️</div>
+        <div class="flow-box">
+          <span class="flow-ico">🛒</span>
+          <div class="flow-lbl" style="color:var(--orange)">KONSUMSI</div>
+          <div class="flow-desc">Kegiatan <strong>menggunakan</strong> barang & jasa</div>
+          <div class="flow-exs">
+            <span class="flow-ex">👨‍👩‍👧 Keluarga</span><span class="flow-ex">🧒 Pelajar</span>
+            <span class="flow-ex">🏠 Rumah tangga</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">🔗</span> Rantai Ekonomi: Dari Sawah ke Meja Makan</div>
+      <div id="rantai-ekonomi"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">📊</span> Tabel Perbandingan Pekerjaan</div>
+      <div style="overflow-x:auto">
+        <table class="tbl">
+          <thead style="background:var(--navy);color:#fff">
+            <tr>
+              <th style="border-radius:10px 0 0 0">Profesi</th>
+              <th>Kegiatan Ekonomi</th>
+              <th>Menghasilkan</th>
+              <th>Dibutuhkan Oleh</th>
+              <th style="border-radius:0 10px 0 0">Sektor</th>
+            </tr>
+          </thead>
+          <tbody id="tbl-perbandingan"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">💡</span> Fakta Menarik Tentang Pekerjaan di Indonesia</div>
+      <div id="fakta-container"></div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goPage(2)">⬅ Kembali</button>
+      <button class="btn btn-green" onclick="goPage(4)">Mulai Kuis ➡</button>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 4: KUIS ══════ -->
+  <div class="page" id="pg-4">
+    <div class="kuis-hdr">
+      <h2>🎮 Kuis Interaktif</h2>
+      <p>Uji pemahamanmu! Jawab setiap soal dan lihat penjelasannya.</p>
+      <div class="kuis-stats">
+        <span class="kuis-stat">❓ <span id="kq-total">10</span> Soal</span>
+        <span class="kuis-stat">⭐ Skor: <span id="kq-skor">0</span></span>
+        <span class="kuis-stat">📝 Soal <span id="kq-cur">1</span>/<span id="kq-tot">10</span></span>
+      </div>
+    </div>
+    <div id="kuis-area"></div>
+    <div class="score-panel" id="score-panel">
+      <div style="font-size:56px">🏆</div>
+      <div class="score-big"><span id="final-skor">0</span></div>
+      <div class="stars-row" id="kuis-stars">⭐⭐⭐</div>
+      <div class="score-msg" id="kuis-msg">Luar biasa!</div>
+      <div class="btn-row" style="justify-content:center;margin-top:16px">
+        <button class="btn btn-gold" onclick="restartKuis()">🔄 Ulangi Kuis</button>
+        <button class="btn btn-teal" onclick="goPage(5)">Latihan ➡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 5: LATIHAN ══════ -->
+  <div class="page" id="pg-5">
+    <div class="pg-header hdr-purple">
+      <div class="pg-eyebrow">Aktivitas Belajar</div>
+      <div class="pg-title">Latihan &amp; Aktivitas</div>
+      <div class="pg-desc">Kerjakan setiap latihan untuk memperdalam pemahaman. Bisa dikerjakan mandiri atau bersama teman!</div>
+      <div class="pg-deco">✏️</div>
+    </div>
+
+    <!-- Latihan 1 -->
+    <div class="latihan-card" style="border-color:var(--teal)">
+      <div class="card-title"><span class="ico">🔍</span> Latihan 1 — Identifikasi Profesi</div>
+      <p class="body-text">Perhatikan setiap profesi berikut. Tuliskan tugas utama dan barang/jasa yang dihasilkan!</p>
+      <div id="lat1-container" style="margin-top:16px"></div>
+    </div>
+
+    <!-- Latihan 2 -->
+    <div class="latihan-card" style="border-color:var(--orange)">
+      <div class="card-title"><span class="ico">🗂️</span> Latihan 2 — Kelompokkan Pekerjaan</div>
+      <p class="body-text">Masukkan nama-nama profesi ke dalam tabel yang sesuai! Tuliskan minimal 3 profesi di setiap kolom.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px">
+        <div>
+          <div style="background:var(--green);color:#fff;border-radius:10px 10px 0 0;padding:10px 14px;font-weight:700;font-size:13px">🏭 PRODUKSI</div>
+          <div style="border:2px solid var(--green);border-top:none;border-radius:0 0 10px 10px;padding:10px">
+            <textarea rows="5" placeholder="1. Petani&#10;2. ...&#10;3. ..."></textarea>
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--blue);color:#fff;border-radius:10px 10px 0 0;padding:10px 14px;font-weight:700;font-size:13px">🚚 DISTRIBUSI</div>
+          <div style="border:2px solid var(--blue);border-top:none;border-radius:0 0 10px 10px;padding:10px">
+            <textarea rows="5" placeholder="1. Kurir&#10;2. ...&#10;3. ..."></textarea>
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--orange);color:#fff;border-radius:10px 10px 0 0;padding:10px 14px;font-weight:700;font-size:13px">🤝 JASA</div>
+          <div style="border:2px solid var(--orange);border-top:none;border-radius:0 0 10px 10px;padding:10px">
+            <textarea rows="5" placeholder="1. Dokter&#10;2. ...&#10;3. ..."></textarea>
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--purple);color:#fff;border-radius:10px 10px 0 0;padding:10px 14px;font-weight:700;font-size:13px">🏛️ PEMERINTAH</div>
+          <div style="border:2px solid var(--purple);border-top:none;border-radius:0 0 10px 10px;padding:10px">
+            <textarea rows="5" placeholder="1. Polisi&#10;2. ...&#10;3. ..."></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Latihan 3 -->
+    <div class="latihan-card" style="border-color:var(--gold)">
+      <div class="card-title"><span class="ico">🔗</span> Latihan 3 — Hubungkan Profesi &amp; Hasilnya</div>
+      <p class="body-text">Tarik garis (tulis huruf) yang menghubungkan profesi (kiri) dengan hasil kerjanya (kanan)!</p>
+      <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:10px 16px;align-items:center;margin-top:16px" id="lat3-grid"></div>
+    </div>
+
+    <!-- Latihan 4 -->
+    <div class="latihan-card" style="border-color:var(--pink)">
+      <div class="card-title"><span class="ico">🧩</span> Latihan 4 — Analisis Cerita</div>
+      <div class="cerita-box">
+        <div class="narasi">🌾 Pak Slamet menanam singkong di kebunnya. Setelah panen, singkong dijual ke <strong>pabrik keripik Bu Lasmi</strong>. Di pabrik, singkong diolah menjadi keripik gurih yang kemudian dikemas rapi. <strong>Pak Dani, seorang pedagang</strong>, mengambil keripik dari pabrik dan menjualnya di pasar dan warung-warung. Anak-anak sekolah membeli keripik itu sebagai camilan.</div>
+      </div>
+      <div class="fg" style="margin-top:14px">
+        <label class="fl">a. Siapa yang melakukan kegiatan PRODUKSI? Jelaskan!</label>
+        <textarea rows="3" placeholder="Tuliskan jawabanmu..."></textarea>
+      </div>
+      <div class="fg">
+        <label class="fl">b. Siapa yang melakukan kegiatan DISTRIBUSI?</label>
+        <textarea rows="2" placeholder="Tuliskan jawabanmu..."></textarea>
+      </div>
+      <div class="fg">
+        <label class="fl">c. Siapa KONSUMEN dalam cerita ini?</label>
+        <textarea rows="2" placeholder="Tuliskan jawabanmu..."></textarea>
+      </div>
+      <div class="fg">
+        <label class="fl">d. Apa hubungan antara Pak Slamet dan Bu Lasmi dalam kegiatan ekonomi?</label>
+        <textarea rows="3" placeholder="Tuliskan jawabanmu..."></textarea>
+      </div>
+    </div>
+
+    <!-- Latihan 5 -->
+    <div class="latihan-card" style="border-color:var(--green)">
+      <div class="card-title"><span class="ico">❤️</span> Latihan 5 — Menghargai Profesi</div>
+      <p class="body-text">Berikan alasan mengapa kita harus menghargai setiap profesi berikut:</p>
+      <div id="lat5-container" style="margin-top:14px"></div>
+      <div class="fg" style="margin-top:16px">
+        <label class="fl">Profesi apa yang paling berjasa dalam hidupmu? Mengapa?</label>
+        <textarea rows="4" placeholder="Tuliskan pendapatmu dengan jujur dan rinci..."></textarea>
+      </div>
+    </div>
+
+    <!-- Latihan 6 -->
+    <div class="latihan-card" style="border-color:var(--blue)">
+      <div class="card-title"><span class="ico">🎤</span> Latihan 6 — Presentasi Profesi Impian</div>
+      <p class="body-text">Rencanakan presentasi singkat (2–3 menit) tentang profesi impianmu!</p>
+      <div class="lk-steps">
+        <div class="lk-step"><div class="lk-snum" style="background:var(--blue)">1</div>Pilih satu profesi yang kamu impikan</div>
+        <div class="lk-step"><div class="lk-snum" style="background:var(--blue)">2</div>Isi form di bawah sebagai panduan presentasimu</div>
+        <div class="lk-step"><div class="lk-snum" style="background:var(--blue)">3</div>Sampaikan di depan kelas atau rekam videomu</div>
+      </div>
+      <div class="fg"><label class="fl">Profesi yang kupilih:</label><input type="text" placeholder="Nama profesi..."></div>
+      <div class="fg"><label class="fl">Mengapa profesi ini menarik bagiku:</label><textarea rows="3" placeholder="Alasanmu..."></textarea></div>
+      <div class="fg"><label class="fl">Tugas dan tanggung jawab profesi ini:</label><textarea rows="3" placeholder="Jelaskan dengan detail..."></textarea></div>
+      <div class="fg"><label class="fl">Barang/jasa yang dihasilkan:</label><textarea rows="2" placeholder="..."></textarea></div>
+      <div class="fg"><label class="fl">Hubungannya dengan kegiatan ekonomi:</label>
+        <div class="radio-row">
+          <label class="ropt"><input type="radio" name="lat6-eko" value="p"><div class="rdot"></div>🏭 Produksi</label>
+          <label class="ropt"><input type="radio" name="lat6-eko" value="d"><div class="rdot"></div>🚚 Distribusi</label>
+          <label class="ropt"><input type="radio" name="lat6-eko" value="j"><div class="rdot"></div>🤝 Jasa</label>
+          <label class="ropt"><input type="radio" name="lat6-eko" value="g"><div class="rdot"></div>🏛️ Pemerintah</label>
+        </div>
+      </div>
+      <div class="fg"><label class="fl">Pesan untuk teman-temanku tentang profesi ini:</label><textarea rows="3" placeholder="Tuliskan pesanmu..."></textarea></div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-outline" onclick="goPage(4)">⬅ Kembali</button>
+      <button class="btn btn-purple" onclick="goPage(6)">Evaluasi Akhir ➡</button>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 6: EVALUASI ══════ -->
+  <div class="page" id="pg-6">
+    <div class="eval-intro">
+      <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:800;margin-bottom:6px">📝 Evaluasi Akhir</div>
+      <p style="opacity:0.8;font-size:14px;margin-bottom:14px">15 soal pilihan ganda · Kerjakan dengan jujur dan teliti!</p>
+      <div class="eval-timer" id="eval-timer">20:00</div>
+      <div style="font-size:12px;opacity:0.65;font-weight:600">Waktu tersisa</div>
+      <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-gold" id="eval-start-btn" onclick="startEval()">▶ Mulai Evaluasi</button>
+        <button class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.3)" onclick="goPage(5)">⬅ Kembali ke Latihan</button>
+      </div>
+    </div>
+    <div id="eval-area"></div>
+    <div id="eval-result" style="display:none">
+      <div class="rekap-hero" style="background:linear-gradient(135deg,#1A2E45,#2D3748)">
+        <div class="rekap-trophy">📊</div>
+        <div class="rekap-name">Hasil Evaluasi</div>
+        <div id="eval-skor-big" style="font-family:'Playfair Display',serif;font-size:64px;font-weight:900;color:var(--gold)">0</div>
+        <div id="eval-grade" style="font-size:16px;margin-top:4px;opacity:0.85"></div>
+        <div id="eval-badge" class="rekap-badge" style="margin-top:12px"></div>
+      </div>
+      <div id="eval-recap-cards"></div>
+      <div class="btn-row" style="justify-content:center">
+        <button class="btn btn-teal" onclick="goPage(7)">Refleksi ➡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════ PAGE 7: REFLEKSI ══════ -->
+  <div class="page" id="pg-7">
+    <div class="pg-header hdr-pink">
+      <div class="pg-eyebrow">Refleksi &amp; Penutup</div>
+      <div class="pg-title">Refleksi Belajar</div>
+      <div class="pg-desc">Renungkan apa yang sudah kamu pelajari dan bagaimana kamu akan menerapkannya!</div>
+      <div class="pg-deco">🌟</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">⭐</span> Penilaian Diri — Seberapa Paham Kamu?</div>
+      <div id="refleksi-tp"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">💭</span> Pertanyaan Refleksi</div>
+      <div class="fg"><label class="fl">Hal paling menarik yang kupelajari:</label><textarea rows="3" placeholder="..."></textarea></div>
+      <div class="fg"><label class="fl">Hal yang masih ingin kupahami lebih dalam:</label><textarea rows="3" placeholder="..."></textarea></div>
+      <div class="fg"><label class="fl">Bagaimana aku akan menghargai orang-orang yang bekerja di sekitarku:</label><textarea rows="4" placeholder="..."></textarea></div>
+      <div class="fg"><label class="fl">Cita-citaku dan alasan memilih profesi tersebut:</label><textarea rows="4" placeholder="..."></textarea></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span class="ico">📊</span> Penilaian Diri</div>
+      <div id="penilaian-diri"></div>
+    </div>
+
+    <button class="btn btn-navy" onclick="showRekap()" style="width:100%;padding:16px;font-size:16px;border-radius:14px;margin-bottom:16px">
+      🏆 Lihat Rekap Belajarku!
+    </button>
+
+    <div id="rekap-section" style="display:none">
+      <div class="rekap-hero">
+        <div class="rekap-trophy">🏆</div>
+        <div class="rekap-name" id="rekap-nm"></div>
+        <div id="rekap-badge-txt" class="rekap-badge"></div>
+      </div>
+      <div class="rekap-grid" id="rekap-items"></div>
+      <div class="card" style="text-align:center;margin-top:18px;background:linear-gradient(135deg,#F0FDF4,#EFF6FF)">
+        <div style="font-size:40px;margin-bottom:10px">🌏</div>
+        <div style="font-family:'Playfair Display',serif;font-size:20px;font-weight:800;color:var(--navy);margin-bottom:8px">Selamat Telah Menyelesaikan Bahan Ajar!</div>
+        <p class="body-text" style="text-align:center">Semua pekerjaan mulia dan saling membutuhkan. Tetap semangat belajar dan gapai cita-citamu! 🚀</p>
+      </div>
+      <div class="btn-row" style="justify-content:center;margin-top:16px">
+        <button class="btn btn-outline" onclick="window.print()">🖨️ Cetak / Simpan PDF</button>
+        <button class="btn btn-teal" onclick="goPage(0)">🔁 Ulangi dari Awal</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modal-bg" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    <span class="modal-emoji" id="m-emoji"></span>
+    <div class="modal-name" id="m-name"></div>
+    <div class="modal-row"><strong>Tugas Utama</strong><p id="m-tugas"></p></div>
+    <div class="modal-row"><strong>Menghasilkan</strong><p id="m-hasil"></p></div>
+    <div class="modal-row"><strong>Kegiatan Ekonomi</strong><p id="m-eko"></p></div>
+    <div class="modal-row"><strong>Dibutuhkan Oleh</strong><p id="m-butuh"></p></div>
+    <div class="modal-row"><strong>Fakta Menarik</strong><p id="m-fakta"></p></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ═══════════════════════════════════════════
+//   DATA
+// ═══════════════════════════════════════════
+const tpData = [
+  {t:'Menyebutkan berbagai jenis pekerjaan di lingkungan sekitar dengan benar.',c:'#0F9B8E'},
+  {t:'Mengelompokkan pekerjaan berdasarkan bidang kegiatan ekonomi (produksi, distribusi, konsumsi).',c:'#F5A623'},
+  {t:'Menjelaskan tugas dan peran beberapa profesi dalam kehidupan sehari-hari.',c:'#8B5CF6'},
+  {t:'Menghubungkan jenis pekerjaan dengan barang atau jasa yang dihasilkan.',c:'#E74C3C'},
+  {t:'Memberikan contoh profesi yang berkaitan dengan kegiatan ekonomi di masyarakat.',c:'#F97316'},
+  {t:'Menunjukkan sikap menghargai dan menghormati semua jenis pekerjaan.',c:'#EC4899'},
+  {t:'Menyajikan hasil pengamatan tentang berbagai profesi melalui diskusi, gambar, atau presentasi.',c:'#3B82F6'},
+];
+
+const profesiData = [
+  {e:'👨‍🌾',n:'Petani',c:'produksi',ct:'Produksi',tugas:'Menanam, merawat, dan memanen tanaman pangan di sawah atau kebun.',hasil:'Beras, sayuran, buah-buahan, umbi-umbian',eko:'Produksi — menghasilkan bahan pangan',butuh:'Seluruh masyarakat yang membutuhkan makanan',fakta:'Indonesia punya ±29 juta petani. Padi adalah tanaman pangan utama yang ditanam petani Indonesia.'},
+  {e:'🐟',n:'Nelayan',c:'produksi',ct:'Produksi',tugas:'Menangkap ikan dan hasil laut lainnya menggunakan perahu dan jaring.',hasil:'Ikan, udang, cumi-cumi, kerang',eko:'Produksi — menghasilkan bahan pangan laut',butuh:'Konsumen ikan dan industri pengolahan makanan',fakta:'Indonesia adalah salah satu negara penghasil ikan terbesar di dunia dengan hasil tangkapan jutaan ton per tahun.'},
+  {e:'👩‍🍳',n:'Koki',c:'produksi',ct:'Produksi',tugas:'Memasak dan menyajikan berbagai hidangan lezat di restoran, hotel, atau katering.',hasil:'Makanan dan minuman siap saji',eko:'Produksi — mengolah bahan mentah menjadi makanan jadi',butuh:'Pelanggan restoran, tamu hotel, peserta katering',fakta:'Chef atau koki profesional bisa menghasilkan ratusan hidangan per hari di restoran besar.'},
+  {e:'🪵',n:'Pengrajin',c:'produksi',ct:'Produksi',tugas:'Membuat berbagai barang kerajinan tangan seperti anyaman, ukiran, atau batik.',hasil:'Kerajinan tangan, mebel, batik, anyaman',eko:'Produksi — membuat barang kerajinan',butuh:'Kolektor, wisatawan, pedagang kerajinan',fakta:'Kerajinan Indonesia seperti batik Yogya dan ukiran Jepara terkenal hingga mancanegara!'},
+  {e:'🏭',n:'Buruh Pabrik',c:'produksi',ct:'Produksi',tugas:'Bekerja di pabrik untuk memproduksi berbagai barang dalam jumlah besar.',hasil:'Produk industri: tekstil, makanan kemasan, elektronik',eko:'Produksi — industri manufaktur',butuh:'Distributor dan konsumen akhir',fakta:'Sektor industri menyerap jutaan tenaga kerja di Indonesia setiap tahunnya.'},
+  {e:'🚚',n:'Kurir',c:'distribusi',ct:'Distribusi',tugas:'Mengambil dan mengantarkan paket atau barang dari pengirim ke penerima.',hasil:'Jasa pengiriman dan distribusi barang',eko:'Distribusi — menyalurkan barang',butuh:'Pembeli online, toko e-commerce, bisnis',fakta:'Pertumbuhan e-commerce membuat profesi kurir berkembang sangat pesat di Indonesia!'},
+  {e:'🧑‍💼',n:'Pedagang',c:'distribusi',ct:'Distribusi',tugas:'Membeli barang dari produsen dan menjualnya kembali kepada konsumen.',hasil:'Kemudahan akses barang bagi masyarakat',eko:'Distribusi — perantara produsen dan konsumen',butuh:'Semua konsumen yang membeli barang',fakta:'Pasar tradisional Indonesia adalah salah satu pusat distribusi terbesar yang menjadi roda ekonomi rakyat.'},
+  {e:'🚛',n:'Supir Truk',c:'distribusi',ct:'Distribusi',tugas:'Mengangkut dan mengantarkan muatan barang dalam jumlah besar ke berbagai kota.',hasil:'Jasa pengangkutan darat',eko:'Distribusi — logistik dan transportasi barang',butuh:'Perusahaan ekspedisi, pedagang grosir',fakta:'Ribuan supir truk berperan vital dalam distribusi sembako dan kebutuhan pokok ke seluruh penjuru Indonesia.'},
+  {e:'👨‍⚕️',n:'Dokter',c:'jasa',ct:'Jasa',tugas:'Memeriksa pasien, mendiagnosis penyakit, dan memberikan pengobatan.',hasil:'Jasa kesehatan dan penyembuhan penyakit',eko:'Jasa — layanan kesehatan',butuh:'Semua orang yang sakit atau butuh pemeriksaan kesehatan',fakta:'Indonesia membutuhkan lebih banyak dokter. Saat ini rasionya sekitar 0,47 dokter per 1000 penduduk.'},
+  {e:'👩‍🏫',n:'Guru',c:'jasa',ct:'Jasa',tugas:'Mendidik dan mengajar siswa di sekolah, membantu mereka tumbuh dan berkembang.',hasil:'Ilmu pengetahuan, keterampilan, dan karakter siswa',eko:'Jasa — layanan pendidikan',butuh:'Siswa, orang tua, dan masyarakat luas',fakta:'Indonesia memiliki sekitar 3 juta guru. Mereka disebut "pahlawan tanpa tanda jasa" karena jasanya yang besar.'},
+  {e:'🧑‍🔧',n:'Montir',c:'jasa',ct:'Jasa',tugas:'Memperbaiki dan merawat kendaraan seperti motor dan mobil agar tetap layak jalan.',hasil:'Kendaraan yang terawat dan aman digunakan',eko:'Jasa — servis dan perbaikan',butuh:'Pemilik kendaraan bermotor',fakta:'Di Indonesia terdapat jutaan kendaraan bermotor, sehingga profesi montir sangat dibutuhkan setiap hari!'},
+  {e:'✈️',n:'Pilot',c:'jasa',ct:'Jasa',tugas:'Mengemudikan pesawat terbang untuk mengangkut penumpang dan kargo.',hasil:'Jasa transportasi udara yang aman',eko:'Jasa — transportasi udara',butuh:'Penumpang pesawat, perusahaan penerbangan',fakta:'Pilot Indonesia harus menempuh pendidikan dan pelatihan ketat selama bertahun-tahun sebelum bisa terbang komersial.'},
+  {e:'👮',n:'Polisi',c:'pemerintah',ct:'Pemerintah',tugas:'Menjaga keamanan dan ketertiban masyarakat, menegakkan hukum.',hasil:'Keamanan dan ketertiban masyarakat',eko:'Jasa pemerintah — keamanan publik',butuh:'Seluruh masyarakat Indonesia',fakta:'POLRI (Kepolisian RI) memiliki lebih dari 400 ribu personel yang bertugas di seluruh Indonesia.'},
+  {e:'💉',n:'Perawat',c:'pemerintah',ct:'Pemerintah',tugas:'Merawat pasien, membantu dokter, memberikan perawatan medis sehari-hari.',hasil:'Perawatan dan pemulihan kesehatan pasien',eko:'Jasa — layanan kesehatan',butuh:'Pasien di rumah sakit, puskesmas, klinik',fakta:'Perawat adalah garda terdepan layanan kesehatan. Mereka bertugas 24 jam untuk merawat pasien.'},
+  {e:'🏛️',n:'Hakim',c:'pemerintah',ct:'Pemerintah',tugas:'Memimpin sidang pengadilan dan memutuskan perkara hukum secara adil.',hasil:'Keadilan hukum bagi masyarakat',eko:'Jasa pemerintah — penegakan hukum',butuh:'Masyarakat yang berperkara, negara',fakta:'Hakim di Indonesia harus lulus seleksi ketat dan pendidikan hukum tinggi sebelum bisa memimpin sidang.'},
+  {e:'🧑‍🚒',n:'Pemadam Kebakaran',c:'pemerintah',ct:'Pemerintah',tugas:'Memadamkan kebakaran dan menyelamatkan korban dari berbagai bencana.',hasil:'Keselamatan jiwa dan harta benda masyarakat',eko:'Jasa pemerintah — keselamatan publik',butuh:'Masyarakat dalam situasi darurat',fakta:'Petugas Damkar harus selalu siap 24 jam dan berlatih keras untuk bisa merespons darurat dengan cepat!'},
+  {e:'🏗️',n:'Arsitek',c:'jasa',ct:'Jasa',tugas:'Merancang desain bangunan, jembatan, dan infrastruktur lainnya.',hasil:'Desain dan rancangan bangunan',eko:'Jasa — perancangan konstruksi',butuh:'Pengembang properti, pemerintah, individu',fakta:'Arsitek Indonesia telah merancang banyak bangunan ikonik yang diakui dunia internasional!'},
+  {e:'📰',n:'Wartawan',c:'jasa',ct:'Jasa',tugas:'Mencari, mengumpulkan, dan menyebarkan informasi dan berita kepada masyarakat.',hasil:'Berita dan informasi untuk publik',eko:'Jasa — layanan informasi media',butuh:'Masyarakat umum yang butuh informasi',fakta:'Kebebasan pers adalah hak fundamental. Indonesia memiliki ribuan media dan puluhan ribu jurnalis.'},
+];
+
+const materiData = [
+  {num:'01',lbl:'Pengertian Pekerjaan',col:'#0F9B8E',isi:`
+    <strong>Pekerjaan</strong> adalah kegiatan yang dilakukan seseorang secara teratur untuk menghasilkan pendapatan atau memenuhi kebutuhan hidup.
+    <ul>
+      <li><strong>Profesi</strong> adalah pekerjaan yang membutuhkan keahlian dan pendidikan khusus, misalnya dokter, guru, dan pengacara.</li>
+      <li><strong>Mata pencaharian</strong> adalah sumber penghasilan utama seseorang.</li>
+      <li>Setiap orang memiliki pekerjaan yang berbeda sesuai kemampuan, pendidikan, dan minatnya.</li>
+    </ul>
+    <br>
+    <div class="info-box info-teal">💡 <strong>Tahukah kamu?</strong> Menurut data BPS, ada lebih dari 500 jenis pekerjaan yang tercatat di Indonesia!</div>
+  `},
+  {num:'02',lbl:'Jenis Pekerjaan Berdasarkan Kegiatan Ekonomi',col:'#F5A623',isi:`
+    Pekerjaan dapat dikelompokkan berdasarkan perannya dalam kegiatan ekonomi:
+    <ul>
+      <li><strong>🏭 Produksi:</strong> Pekerjaan yang menghasilkan barang/jasa. Contoh: Petani, nelayan, koki, pengrajin, buruh pabrik.</li>
+      <li><strong>🚚 Distribusi:</strong> Pekerjaan yang menyalurkan barang dari produsen ke konsumen. Contoh: Pedagang, kurir, supir truk.</li>
+      <li><strong>🛒 Konsumsi:</strong> Pihak yang menggunakan barang/jasa. Semua orang adalah konsumen!</li>
+    </ul>
+    <div class="info-box info-gold">⚠️ <strong>Penting!</strong> Satu orang bisa berperan sebagai produsen sekaligus konsumen. Petani yang menjual beras (produsen) juga membeli sayuran (konsumen).</div>
+  `},
+  {num:'03',lbl:'Pekerjaan di Sektor Jasa',col:'#F97316',isi:`
+    Sektor jasa adalah pekerjaan yang menghasilkan layanan (bukan barang fisik):
+    <ul>
+      <li><strong>Kesehatan:</strong> Dokter, perawat, apoteker, bidan</li>
+      <li><strong>Pendidikan:</strong> Guru, dosen, tutor, pelatih</li>
+      <li><strong>Transportasi:</strong> Pilot, masinis, sopir taksi, nahkoda</li>
+      <li><strong>Keuangan:</strong> Bankir, akuntan, agen asuransi</li>
+      <li><strong>Teknologi:</strong> Programmer, analis data, desainer web</li>
+    </ul>
+    <div class="info-box info-teal">💡 Sektor jasa menjadi tulang punggung ekonomi modern. Di Indonesia, sektor jasa menyumbang lebih dari 55% PDB nasional!</div>
+  `},
+  {num:'04',lbl:'Pekerjaan di Sektor Pemerintah',col:'#8B5CF6',isi:`
+    Pegawai pemerintah (ASN — Aparatur Sipil Negara) bekerja untuk melayani masyarakat:
+    <ul>
+      <li><strong>TNI dan Polri:</strong> Menjaga keamanan negara dan masyarakat</li>
+      <li><strong>Pegawai Negeri Sipil (PNS):</strong> Guru, dokter, dan tenaga ahli pemerintah</li>
+      <li><strong>Aparat Penegak Hukum:</strong> Jaksa, hakim, dan KPK</li>
+    </ul>
+    <div class="info-box info-gold">📌 Pegawai pemerintah menerima gaji dari negara (dari pajak masyarakat). Mereka wajib melayani masyarakat dengan sepenuh hati!</div>
+  `},
+  {num:'05',lbl:'Hubungan Pekerjaan &amp; Pemenuhan Kebutuhan',col:'#EC4899',isi:`
+    Setiap pekerjaan berperan dalam memenuhi kebutuhan hidup manusia:
+    <ul>
+      <li><strong>Kebutuhan Primer:</strong> Pangan (petani, nelayan), sandang (penjahit, buruh tekstil), papan (arsitek, tukang bangunan)</li>
+      <li><strong>Kebutuhan Sekunder:</strong> Hiburan (seniman), kendaraan (montir), komunikasi (teknisi)</li>
+      <li><strong>Kebutuhan Tersier:</strong> Wisata (pemandu wisata), investasi (bankir)</li>
+    </ul>
+    <div class="info-box info-red">❗ Tanpa petani, kita tidak bisa makan. Tanpa dokter, kita tidak bisa sembuh. Setiap pekerjaan SALING MEMBUTUHKAN!</div>
+  `},
+  {num:'06',lbl:'Menghargai Semua Profesi',col:'#3B82F6',isi:`
+    Sikap menghargai profesi adalah nilai penting yang harus dimiliki setiap anak:
+    <ul>
+      <li>🙏 <strong>Tidak meremehkan</strong> pekerjaan apapun, karena semua pekerjaan mulia</li>
+      <li>😊 <strong>Berterima kasih</strong> kepada pekerja yang membantu kita setiap hari</li>
+      <li>💪 <strong>Menghormati</strong> kerja keras orang lain</li>
+      <li>🌟 <strong>Rajin belajar</strong> agar bisa berkontribusi dengan profesi yang baik</li>
+    </ul>
+    <div class="info-box info-teal">🌟 Petugas kebersihan yang menyapu jalan sama mulianya dengan dokter yang menyembuhkan pasien. Keduanya dibutuhkan masyarakat!</div>
+  `},
+];
+
+const kuisData = [
+  {q:'Pak Amir setiap hari bekerja di sawah menanam padi dan sayuran. Pak Amir bekerja sebagai...',e:'🌾',opts:['👷 Pedagang','👨‍🌾 Petani','🚚 Kurir','👨‍⚕️ Dokter'],ans:1,exp:'Petani adalah orang yang menanam dan memanen tanaman pangan di sawah atau kebun. Pekerjaannya termasuk kegiatan PRODUKSI!'},
+  {q:'Kegiatan menghasilkan barang atau jasa untuk memenuhi kebutuhan masyarakat disebut...',e:'🏭',opts:['🛒 Konsumsi','🚚 Distribusi','🏭 Produksi','💰 Investasi'],ans:2,exp:'PRODUKSI adalah kegiatan membuat atau menghasilkan barang dan jasa. Petani, nelayan, dan koki adalah contoh produsen.'},
+  {q:'Bu Rini bekerja mengantarkan paket-paket dari toko online ke rumah pelanggan setiap hari. Bu Rini bekerja sebagai...',e:'📦',opts:['👩‍🍳 Koki','👩‍🏫 Guru','🚚 Kurir','👮 Polisi'],ans:2,exp:'Kurir bertugas mengantarkan paket dan barang dari pengirim ke penerima. Ini adalah kegiatan DISTRIBUSI karena menyalurkan barang.'},
+  {q:'Pak Hendra membeli beras dari petani, lalu menjualnya di pasar kepada pembeli. Kegiatan ekonomi yang dilakukan Pak Hendra adalah...',e:'🏪',opts:['🏭 Produksi','🚚 Distribusi','🛒 Konsumsi','💰 Tabungan'],ans:1,exp:'Pedagang termasuk kegiatan DISTRIBUSI karena berperan menyalurkan barang dari produsen (petani) ke konsumen (pembeli di pasar).'},
+  {q:'Kegiatan memakai atau menggunakan barang dan jasa untuk memenuhi kebutuhan disebut...',e:'🛒',opts:['🏭 Produksi','🚚 Distribusi','🛒 Konsumsi','🏪 Penjualan'],ans:2,exp:'KONSUMSI adalah kegiatan menggunakan atau memakai barang/jasa. Saat kita makan nasi, memakai baju, atau naik angkutan, kita sedang berkonsumsi!'},
+  {q:'Profesi yang bertugas menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum adalah...',e:'🚔',opts:['👨‍⚕️ Dokter','🧑‍🔧 Montir','👮 Polisi','✈️ Pilot'],ans:2,exp:'Polisi (POLRI) bertugas menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum. Ini adalah jasa dari pemerintah untuk masyarakat!'},
+  {q:'Apa yang dihasilkan oleh seorang guru dalam menjalankan profesinya?',e:'📚',opts:['🍚 Makanan bergizi','🏠 Bangunan rumah','📚 Ilmu pengetahuan','👗 Pakaian berkualitas'],ans:2,exp:'Guru menghasilkan ILMU PENGETAHUAN dan mendidik karakter siswa. Ini adalah jasa pendidikan yang sangat berharga untuk masa depan bangsa!'},
+  {q:'Nelayan menghasilkan ikan yang kemudian dijual ke pedagang pasar. Pedagang pasar menjualnya ke konsumen. Nelayan melakukan kegiatan ekonomi...',e:'🐟',opts:['🚚 Distribusi','🏭 Produksi','🛒 Konsumsi','💰 Investasi'],ans:1,exp:'Nelayan melakukan kegiatan PRODUKSI karena ia menghasilkan ikan dari laut. Pedagang pasar melakukan DISTRIBUSI dengan menjualkan ikan ke konsumen.'},
+  {q:'Sikap yang benar saat melihat petugas kebersihan sedang menyapu jalan adalah...',e:'🧹',opts:['😂 Mengejek dan menertawakan','😒 Mengabaikan dan berlalu','🙏 Menghargai dan berterima kasih','😤 Meremehkan pekerjaannya'],ans:2,exp:'Kita HARUS MENGHARGAI semua pekerjaan! Petugas kebersihan sangat berjasa menjaga lingkungan kita bersih dan sehat. Ucapkan terima kasih kepada mereka!'},
+  {q:'Pak Andi adalah seorang arsitek yang merancang desain rumah sakit baru di kotanya. Profesi arsitek termasuk dalam sektor...',e:'🏗️',opts:['🏭 Produksi barang','🚚 Distribusi','🤝 Jasa','🛒 Konsumsi'],ans:2,exp:'Arsitek termasuk sektor JASA karena menghasilkan layanan berupa rancangan/desain bangunan, bukan barang fisik. Jasa arsitek sangat penting untuk konstruksi!'},
+];
+
+const evalData = [
+  {q:'Pekerjaan yang menghasilkan bahan mentah langsung dari alam disebut pekerjaan...',e:'🌿',opts:['Industri','Primer','Tersier','Kuartener'],ans:1,exp:'Pekerjaan primer menghasilkan bahan mentah dari alam, seperti petani, nelayan, dan penambang.'},
+  {q:'Bu Lisa membuat batik tulis yang indah dan menjualnya ke toko oleh-oleh. Kegiatan membuat batik termasuk...',e:'🎨',opts:['Distribusi','Konsumsi','Produksi','Investasi'],ans:2,exp:'Membuat batik adalah kegiatan PRODUKSI karena menghasilkan barang (kain batik).'},
+  {q:'Manakah dari berikut yang BUKAN merupakan contoh kegiatan distribusi?',e:'🔄',opts:['Supir truk mengangkut beras','Nelayan menangkap ikan di laut','Pedagang menjual barang di pasar','Kurir mengantar paket'],ans:1,exp:'Nelayan menangkap ikan adalah kegiatan PRODUKSI, bukan distribusi. Distribusi adalah kegiatan menyalurkan barang.'},
+  {q:'Seorang dokter yang bekerja di rumah sakit pemerintah disebut...',e:'🏥',opts:['Wirausahawan','Pegawai swasta','Aparatur Sipil Negara (ASN)','Pedagang'],ans:2,exp:'Dokter yang bekerja di rumah sakit milik pemerintah disebut ASN (Aparatur Sipil Negara) atau PNS.'},
+  {q:'Kegiatan ekonomi manakah yang dilakukan ketika sebuah keluarga membeli sayuran di pasar?',e:'🥬',opts:['Produksi','Distribusi','Konsumsi','Investasi'],ans:2,exp:'Membeli sayuran untuk dimakan adalah kegiatan KONSUMSI karena menggunakan barang untuk memenuhi kebutuhan.'},
+  {q:'Pak Daud bekerja memperbaiki ponsel rusak milik pelanggan. Jenis kegiatan ekonomi yang dilakukan Pak Daud adalah...',e:'📱',opts:['Produksi barang','Distribusi','Jasa perbaikan','Konsumsi'],ans:2,exp:'Memperbaiki barang adalah kegiatan JASA karena menghasilkan layanan berupa perbaikan, bukan produk baru.'},
+  {q:'Manakah urutan rantai ekonomi yang BENAR untuk beras yang kita makan?',e:'🍚',opts:['Konsumen → Pedagang → Petani','Pedagang → Petani → Konsumen','Petani → Pedagang → Konsumen','Konsumen → Petani → Pedagang'],ans:2,exp:'Urutan yang benar: Petani (PRODUKSI) → Pedagang (DISTRIBUSI) → Konsumen (KONSUMSI).'},
+  {q:'Seorang pilot yang menerbangkan pesawat termasuk pekerjaan di bidang...',e:'✈️',opts:['Produksi','Pertanian','Jasa transportasi','Distribusi barang'],ans:2,exp:'Pilot adalah pekerjaan jasa transportasi udara karena menghasilkan layanan mengangkut penumpang/kargo.'},
+  {q:'Sikap menghargai semua pekerjaan berarti kita...',e:'❤️',opts:['Menganggap dokter lebih mulia dari tukang sampah','Tidak mau bergaul dengan anak pedagang kaki lima','Menghormati semua pekerja tanpa membeda-bedakan','Hanya menghargai pekerjaan yang bergaji tinggi'],ans:2,exp:'Menghargai semua pekerjaan berarti menghormati SEMUA pekerja tanpa membeda-bedakan, karena semua pekerjaan mulia dan saling dibutuhkan.'},
+  {q:'Jika tidak ada petani, apa yang kemungkinan besar akan terjadi?',e:'🚜',opts:['Harga BBM naik','Kekurangan bahan pangan','Macet di jalan','Listrik padam'],ans:1,exp:'Tanpa petani, tidak ada yang menghasilkan bahan pangan seperti beras dan sayuran, sehingga masyarakat akan kekurangan bahan makanan.'},
+  {q:'Bu Wati adalah penjahit yang membuat baju seragam sekolah. Profesi Bu Wati menghasilkan...',e:'👗',opts:['Jasa kesehatan','Barang berupa pakaian','Distribusi kain','Konsumsi tekstil'],ans:1,exp:'Penjahit menghasilkan BARANG berupa pakaian jadi dari bahan kain. Ini termasuk kegiatan produksi.'},
+  {q:'Manakah yang merupakan contoh pekerjaan di sektor primer (mengambil langsung dari alam)?',e:'🌍',opts:['Programmer','Akuntan','Penambang emas','Guru'],ans:2,exp:'Penambang emas mengambil hasil bumi langsung dari alam, sehingga termasuk sektor primer sama seperti petani dan nelayan.'},
+  {q:'Apa yang membedakan "profesi" dari pekerjaan biasa?',e:'🎓',opts:['Gajinya lebih besar','Membutuhkan keahlian dan pendidikan khusus','Dikerjakan di kantor','Hanya dilakukan orang dewasa'],ans:1,exp:'Profesi membutuhkan KEAHLIAN KHUSUS dan biasanya pendidikan formal, seperti dokter (butuh kuliah kedokteran) dan pengacara (butuh kuliah hukum).'},
+  {q:'Seorang wartawan yang meliput berita tentang banjir sedang menjalankan fungsi...',e:'📰',opts:['Distribusi barang','Produksi makanan','Jasa informasi kepada publik','Konsumsi media'],ans:2,exp:'Wartawan menyebarkan informasi dan berita kepada masyarakat. Ini adalah jasa informasi yang sangat penting untuk kepentingan publik.'},
+  {q:'Dari profesi-profesi berikut, manakah yang termasuk Aparatur Sipil Negara (ASN)?',e:'🏛️',opts:['Pedagang pasar','Koki restoran swasta','Guru sekolah negeri','Supir taksi online'],ans:2,exp:'Guru sekolah negeri adalah ASN (Aparatur Sipil Negara) yang digaji oleh negara. Mereka melayani masyarakat di bidang pendidikan.'},
+];
+
+const rantaiEkonomi = [
+  {judul:'🌾 Beras: Dari Sawah ke Meja Makan',langkah:[{ico:'👨‍🌾',lbl:'Petani menanam padi di sawah',eko:'PRODUKSI'},{ico:'🚜',lbl:'Padi dipanen & diproses jadi beras',eko:'PRODUKSI'},{ico:'🚚',lbl:'Beras diangkut ke gudang distributor',eko:'DISTRIBUSI'},{ico:'🏪',lbl:'Pedagang menjual beras di pasar',eko:'DISTRIBUSI'},{ico:'👨‍👩‍👧',lbl:'Keluarga membeli & memasak nasi',eko:'KONSUMSI'}]},
+  {judul:'🐟 Ikan: Dari Laut ke Piringmu',langkah:[{ico:'⛵',lbl:'Nelayan menangkap ikan di laut',eko:'PRODUKSI'},{ico:'🏭',lbl:'Ikan diolah di pabrik/TPI',eko:'PRODUKSI'},{ico:'🚛',lbl:'Supir truk membawa ikan ke kota',eko:'DISTRIBUSI'},{ico:'🛒',lbl:'Kita membeli ikan di supermarket',eko:'KONSUMSI'}]},
+];
+
+const faktaData = [
+  {ico:'🌾',fakta:'Indonesia adalah salah satu produsen beras terbesar di dunia dengan produksi sekitar 54 juta ton per tahun.'},
+  {ico:'🐟',fakta:'Indonesia memiliki garis pantai terpanjang kedua di dunia (~95.000 km), membuat nelayan menjadi profesi penting.'},
+  {ico:'🏭',fakta:'Sektor industri manufaktur menyerap sekitar 18 juta tenaga kerja di Indonesia.'},
+  {ico:'🧑‍💻',fakta:'Profesi di bidang teknologi digital menjadi yang paling cepat berkembang di Indonesia dalam 10 tahun terakhir.'},
+  {ico:'🌏',fakta:'Jumlah penduduk Indonesia yang bekerja sekitar 140 juta orang — terbesar ke-4 di dunia!'},
+];
+
+const lat1Profesi = [
+  {e:'🧑‍🏭',n:'Buruh Pabrik'},
+  {e:'💉',n:'Perawat'},
+  {e:'🧑‍🚒',n:'Pemadam Kebakaran'},
+  {e:'📰',n:'Wartawan'},
+];
+
+const lat5Profesi = [
+  {e:'🧹',n:'Petugas Kebersihan'},
+  {e:'🚛',n:'Supir Truk'},
+  {e:'⚡',n:'Teknisi Listrik'},
+  {e:'🌾',n:'Petani'},
+];
+
+const lat3Left = ['👨‍🌾 Petani','🐟 Nelayan','👩‍🏫 Guru','👮 Polisi','🧑‍🔧 Montir','✈️ Pilot'];
+const lat3Right = ['A. Keamanan masyarakat','B. Bahan pangan laut','C. Bahan pangan darat','D. Transportasi udara','E. Ilmu pengetahuan','F. Kendaraan terawat'];
+const lat3Ans = ['C','B','E','A','F','D'];
+
+const penilaianItems = [
+  {t:'Saya bisa menyebutkan minimal 5 jenis pekerjaan',opts:['Belum Bisa','Cukup Bisa','Bisa!']},
+  {t:'Saya bisa mengelompokkan pekerjaan ke dalam produksi/distribusi/jasa',opts:['Belum Bisa','Cukup Bisa','Bisa!']},
+  {t:'Saya bisa menjelaskan tugas dokter, guru, petani dengan benar',opts:['Belum Bisa','Cukup Bisa','Bisa!']},
+  {t:'Saya menghargai semua pekerjaan tanpa membeda-bedakan',opts:['Belum Bisa','Cukup Bisa','Bisa!']},
+  {t:'Saya bisa menceritakan hubungan pekerjaan dan kegiatan ekonomi',opts:['Belum Bisa','Cukup Bisa','Bisa!']},
+];
+
+// ═══════════════════════════════════════════
+//   STATE
+// ═══════════════════════════════════════════
+let curPage=0, pageDone=new Array(8).fill(false);
+let kuisQ=0, kuisSkor=0, kuisAns=[];
+let evalStarted=false, evalTimer=null, evalSisa=1200;
+let evalSkor=0, evalAns=[];
+
+// ═══════════════════════════════════════════
+//   COVER
+// ═══════════════════════════════════════════
+const fItems=['👨‍⚕️','👩‍🌾','👨‍🏫','🚚','👷','🧑‍🔧','✈️','👮','🐟','📰','🏛️','💉'];
+const fe=document.getElementById('fEmojis');
+fItems.forEach((em,i)=>{
+  const d=document.createElement('div');
+  d.className='fe';d.textContent=em;
+  d.style.cssText=`left:${Math.random()*95}%;top:${Math.random()*90}%;animation-delay:${i*0.7}s;animation-duration:${7+Math.random()*6}s`;
+  fe.appendChild(d);
+});
+document.getElementById('inp-tgl').value=new Date().toLocaleDateString('id-ID',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+
+function startApp(){
+  const nm=document.getElementById('inp-nama').value.trim();
+  if(!nm){toast('⚠️ Isi namamu dulu ya!');return}
+  document.getElementById('cover').style.display='none';
+  document.getElementById('app').style.display='block';
+  initAll();
+}
+
+// ═══════════════════════════════════════════
+//   NAVIGATION
+// ═══════════════════════════════════════════
+function goPage(i){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('active',j===i));
+  document.getElementById('pg-'+i).classList.add('active');
+  curPage=i;
+  pageDone[i]=true;
+  updateProg();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function updateProg(){
+  const done=pageDone.filter(Boolean).length;
+  document.getElementById('prog').style.width=(done/8*100)+'%';
+}
+
+// ═══════════════════════════════════════════
+//   INIT
+// ═══════════════════════════════════════════
+function initAll(){
+  renderTP();
+  renderAccordion();
+  renderProfesi('semua');
+  renderRantai();
+  renderTblPerbandingan();
+  renderFakta();
+  renderKuis();
+  renderLat1();
+  renderLat3();
+  renderLat5();
+  renderRefleksiTP();
+  renderPenilaianDiri();
+}
+
+// ═══════════════════════════════════════════
+//   RENDER TP
+// ═══════════════════════════════════════════
+function renderTP(){
+  document.getElementById('tp-grid').innerHTML=tpData.map((tp,i)=>`
+    <div class="tp-chip">
+      <div class="tp-n" style="background:${tp.c}">${i+1}</div>
+      <div class="tp-t">${tp.t}</div>
+    </div>`).join('');
+}
+
+// ═══════════════════════════════════════════
+//   ACCORDION
+// ═══════════════════════════════════════════
+function renderAccordion(){
+  document.getElementById('accordions').innerHTML=materiData.map((m,i)=>`
+    <div class="accordion">
+      <div class="acc-head" id="ah-${i}" onclick="toggleAcc(${i})">
+        <div class="acc-head-left">
+          <div class="acc-num" style="background:${m.col}">${m.num}</div>
+          <div class="acc-lbl">${m.lbl}</div>
+        </div>
+        <span class="acc-arrow">▼</span>
+      </div>
+      <div class="acc-body" id="ab-${i}">${m.isi}</div>
+    </div>`).join('');
+}
+function toggleAcc(i){
+  const h=document.getElementById('ah-'+i),b=document.getElementById('ab-'+i);
+  h.classList.toggle('open');b.classList.toggle('open');
+}
+
+// ═══════════════════════════════════════════
+//   PROFESI
+// ═══════════════════════════════════════════
+function renderProfesi(cat){
+  const g=document.getElementById('profesi-grid');
+  const list=cat==='semua'?profesiData:profesiData.filter(p=>p.c===cat);
+  g.innerHTML=list.map(p=>`
+    <div class="prof-card cat-${p.c}" onclick="openModal(${profesiData.indexOf(p)})">
+      <span class="prof-emoji">${p.e}</span>
+      <div class="prof-name">${p.n}</div>
+      <span class="prof-tag tag-${p.c}">${p.ct}</span>
+    </div>`).join('');
+}
+function filterProf(cat,btn){
+  document.querySelectorAll('.filt').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  renderProfesi(cat);
+}
+function openModal(i){
+  const p=profesiData[i];
+  document.getElementById('m-emoji').textContent=p.e;
+  document.getElementById('m-name').textContent=p.n;
+  document.getElementById('m-tugas').textContent=p.tugas;
+  document.getElementById('m-hasil').textContent=p.hasil;
+  document.getElementById('m-eko').textContent=p.eko;
+  document.getElementById('m-butuh').textContent=p.butuh;
+  document.getElementById('m-fakta').textContent=p.fakta;
+  document.getElementById('modal-bg').classList.add('open');
+}
+function closeModal(e){if(e.target.id==='modal-bg')closeModalDirect()}
+function closeModalDirect(){document.getElementById('modal-bg').classList.remove('open')}
+
+// ═══════════════════════════════════════════
+//   RANTAI EKONOMI
+// ═══════════════════════════════════════════
+function renderRantai(){
+  document.getElementById('rantai-ekonomi').innerHTML=rantaiEkonomi.map(r=>`
+    <div style="margin-bottom:20px">
+      <div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:12px">${r.judul}</div>
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+        ${r.langkah.map((l,i)=>`
+          <div style="text-align:center;background:#F8F9FC;border:1px solid var(--border);border-radius:12px;padding:12px 10px;min-width:100px;flex:1">
+            <div style="font-size:28px">${l.ico}</div>
+            <div style="font-size:11px;font-weight:600;color:var(--slate);margin-top:4px;line-height:1.4">${l.lbl}</div>
+            <div style="margin-top:6px;display:inline-block;padding:2px 8px;border-radius:50px;font-size:10px;font-weight:700;background:${l.eko==='PRODUKSI'?'#D1FAE5':l.eko==='DISTRIBUSI'?'#DBEAFE':'#FFEDD5'};color:${l.eko==='PRODUKSI'?'#065F46':l.eko==='DISTRIBUSI'?'#1E3A8A':'#9A3412'}">${l.eko}</div>
+          </div>
+          ${i<r.langkah.length-1?'<div style="font-size:20px;color:#CCC;flex-shrink:0">→</div>':''}`).join('')}
+      </div>
+    </div>`).join('');
+}
+
+// ═══════════════════════════════════════════
+//   TABEL PERBANDINGAN
+// ═══════════════════════════════════════════
+function renderTblPerbandingan(){
+  const rows=[
+    {p:'👨‍🌾 Petani',eko:'Produksi',hasil:'Beras, sayuran',butuh:'Konsumen pangan',sek:'Primer'},
+    {p:'🐟 Nelayan',eko:'Produksi',hasil:'Ikan, udang',butuh:'Konsumen & industri',sek:'Primer'},
+    {p:'🚚 Kurir',eko:'Distribusi',hasil:'Jasa pengiriman',butuh:'Pembeli online',sek:'Tersier'},
+    {p:'👨‍⚕️ Dokter',eko:'Jasa',hasil:'Layanan kesehatan',butuh:'Pasien',sek:'Tersier'},
+    {p:'👩‍🏫 Guru',eko:'Jasa',hasil:'Ilmu pengetahuan',butuh:'Siswa & masyarakat',sek:'Tersier'},
+    {p:'🧑‍💼 Pedagang',eko:'Distribusi',hasil:'Kemudahan belanja',butuh:'Konsumen',sek:'Sekunder'},
+    {p:'👮 Polisi',eko:'Jasa Pemerintah',hasil:'Keamanan',butuh:'Seluruh masyarakat',sek:'Pemerintah'},
+  ];
+  document.getElementById('tbl-perbandingan').innerHTML=rows.map(r=>`
+    <tr><td><strong>${r.p}</strong></td><td>${r.eko}</td><td>${r.hasil}</td><td>${r.butuh}</td><td>${r.sek}</td></tr>`).join('');
+}
+
+// ═══════════════════════════════════════════
+//   FAKTA
+// ═══════════════════════════════════════════
+function renderFakta(){
+  document.getElementById('fakta-container').innerHTML=faktaData.map(f=>`
+    <div style="display:flex;gap:12px;align-items:flex-start;padding:12px;background:#FAFBFF;border-radius:10px;margin-bottom:8px;border:1px solid var(--border)">
+      <span style="font-size:24px;flex-shrink:0">${f.ico}</span>
+      <span style="font-size:13px;font-weight:500;color:var(--slate);line-height:1.6">${f.fakta}</span>
+    </div>`).join('');
+}
+
+// ═══════════════════════════════════════════
+//   KUIS
+// ═══════════════════════════════════════════
+function renderKuis(){
+  if(kuisQ>=kuisData.length){showScorePanel();return}
+  const q=kuisData[kuisQ];
+  document.getElementById('kq-cur').textContent=kuisQ+1;
+  document.getElementById('kq-tot').textContent=kuisData.length;
+  document.getElementById('score-panel').classList.remove('show');
+  const abcds=['A','B','C','D'];
+  const colors=['#E74C3C','#F97316','#3B82F6','#8B5CF6'];
+  document.getElementById('kuis-area').innerHTML=`
+    <div class="q-card">
+      <div class="q-meta">Soal ${kuisQ+1} dari ${kuisData.length}</div>
+      <span class="q-emoji">${q.e}</span>
+      <div class="q-text">${q.q}</div>
+      <div class="opts">${q.opts.map((o,i)=>`
+        <button class="opt" id="opt-${i}" onclick="answerKuis(${i})">
+          <div class="opt-icon" style="background:${colors[i]}">${abcds[i]}</div>${o}
+        </button>`).join('')}
+      </div>
+      <div class="explain" id="kuis-exp">${q.exp}</div>
+    </div>
+    <div style="display:flex;gap:10px;justify-content:center;margin-top:4px">
+      <button class="btn btn-outline" id="next-btn" onclick="nextKuis()" style="display:none">Lanjut ➡</button>
+    </div>`;
+}
+function answerKuis(sel){
+  if(kuisAns[kuisQ]!==undefined)return;
+  kuisAns[kuisQ]=sel;
+  const q=kuisData[kuisQ];
+  const exp=document.getElementById('kuis-exp');
+  exp.classList.add('show');
+  q.opts.forEach((_,i)=>{
+    const b=document.getElementById('opt-'+i);
+    b.disabled=true;
+    if(i===q.ans)b.classList.add('correct');
+    else if(i===sel)b.classList.add('wrong');
+  });
+  if(sel===q.ans){kuisSkor++;document.getElementById('kq-skor').textContent=kuisSkor}
+  else exp.classList.add('wrong-exp');
+  document.getElementById('next-btn').style.display='inline-flex';
+}
+function nextKuis(){kuisQ++;renderKuis()}
+function showScorePanel(){
+  document.getElementById('kuis-area').innerHTML='';
+  const pct=Math.round(kuisSkor/kuisData.length*100);
+  document.getElementById('final-skor').textContent=pct+'%';
+  let stars='⭐',msg='Terus semangat belajar! 💪';
+  if(pct>=60){stars='⭐⭐';msg='Bagus! Hampir sempurna! 😊'}
+  if(pct>=80){stars='⭐⭐⭐';msg='Luar biasa! Kamu sangat hebat! 🎉'}
+  document.getElementById('kuis-stars').textContent=stars;
+  document.getElementById('kuis-msg').textContent=msg+` (${kuisSkor}/${kuisData.length} benar)`;
+  document.getElementById('score-panel').classList.add('show');
+}
+function restartKuis(){kuisQ=0;kuisSkor=0;kuisAns=[];document.getElementById('kq-skor').textContent=0;renderKuis()}
+
+// ═══════════════════════════════════════════
+//   LATIHAN
+// ═══════════════════════════════════════════
+function renderLat1(){
+  document.getElementById('lat1-container').innerHTML=lat1Profesi.map(p=>`
+    <div style="background:#F8F9FC;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px;display:flex;align-items:flex-start;gap:14px">
+      <span style="font-size:40px">${p.e}</span>
+      <div style="flex:1">
+        <div style="font-weight:800;font-size:15px;color:var(--navy);margin-bottom:10px">${p.n}</div>
+        <div class="fg"><label class="fl">Tugas utama:</label><textarea rows="2" placeholder="Tuliskan tugas ${p.n}..."></textarea></div>
+        <div class="fg"><label class="fl">Menghasilkan (barang/jasa):</label><input type="text" placeholder="..."></div>
+      </div>
+    </div>`).join('');
+}
+function renderLat3(){
+  document.getElementById('lat3-grid').innerHTML=
+    lat3Left.map((l,i)=>`
+      <div style="background:var(--teal2);border:2px solid var(--teal);border-radius:10px;padding:10px 14px;font-size:13px;font-weight:700;color:#006B61">${l}</div>
+      <div style="text-align:center;font-size:20px;color:#CCC">→</div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <input type="text" placeholder="Jawaban (A/B/...)" style="max-width:90px;text-transform:uppercase">
+        <span style="font-size:12px;font-weight:600;color:var(--muted)">(Jawaban: ${lat3Ans[i]})</span>
+      </div>`).join('')+
+    `<div style="grid-column:1/-1;margin-top:12px;padding:14px;background:#FFF4DC;border:2px solid var(--gold);border-radius:12px">
+      <div style="font-size:12px;font-weight:700;color:#7A5000;margin-bottom:8px">📋 PILIHAN JAWABAN:</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">${lat3Right.map(r=>`<span style="background:#fff;border:1px solid var(--border);border-radius:8px;padding:5px 12px;font-size:12px;font-weight:600">${r}</span>`).join('')}</div>
+    </div>`;
+}
+function renderLat5(){
+  document.getElementById('lat5-container').innerHTML=lat5Profesi.map(p=>`
+    <div style="margin-bottom:14px">
+      <label class="fl">${p.e} Mengapa kita harus menghargai <strong>${p.n}</strong>?</label>
+      <textarea rows="2" placeholder="Tuliskan alasanmu..."></textarea>
+    </div>`).join('');
+}
+
+// ═══════════════════════════════════════════
+//   EVALUASI
+// ═══════════════════════════════════════════
+function startEval(){
+  if(evalStarted)return;
+  evalStarted=true;
+  document.getElementById('eval-start-btn').style.display='none';
+  renderEvalSoal();
+  evalTimer=setInterval(()=>{
+    evalSisa--;
+    const m=Math.floor(evalSisa/60),s=evalSisa%60;
+    document.getElementById('eval-timer').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+    if(evalSisa<=0){clearInterval(evalTimer);submitEval()}
+  },1000);
+}
+function renderEvalSoal(){
+  const abcds=['A','B','C','D'];
+  document.getElementById('eval-area').innerHTML=evalData.map((q,qi)=>`
+    <div class="eval-card">
+      <div class="eval-qnum">Soal ${qi+1} dari ${evalData.length}</div>
+      <div style="font-size:30px;margin-bottom:6px">${q.e}</div>
+      <div class="eval-qtext">${q.q}</div>
+      <div class="eval-opts">${q.opts.map((o,oi)=>`
+        <button class="eval-opt" id="eq-${qi}-${oi}" onclick="selectEval(${qi},${oi})">
+          <span style="min-width:22px;height:22px;border-radius:6px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0">${abcds[oi]}</span>${o}
+        </button>`).join('')}
+      </div>
+    </div>`).join('')+
+    `<div style="text-align:center;margin-top:20px">
+      <button class="btn btn-navy" onclick="submitEval()" style="padding:14px 40px">📤 Kumpulkan Jawaban</button>
+    </div>`;
+}
+function selectEval(qi,oi){
+  for(let j=0;j<4;j++){
+    const b=document.getElementById('eq-'+qi+'-'+j);
+    if(b){b.classList.remove('chosen')}
+  }
+  document.getElementById('eq-'+qi+'-'+oi).classList.add('chosen');
+  evalAns[qi]=oi;
+}
+function submitEval(){
+  clearInterval(evalTimer);
+  evalSkor=0;
+  evalData.forEach((q,qi)=>{
+    if(evalAns[qi]===q.ans)evalSkor++;
+    for(let j=0;j<q.opts.length;j++){
+      const b=document.getElementById('eq-'+qi+'-'+j);
+      if(!b)continue;
+      b.classList.add('locked');
+      if(j===q.ans)b.classList.add('ev-correct');
+      else if(j===evalAns[qi])b.classList.add('ev-wrong');
+    }
+  });
+  const pct=Math.round(evalSkor/evalData.length*100);
+  const grade=pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'E';
+  const badges={A:'🥇 Sangat Memuaskan',B:'🥈 Memuaskan',C:'🥉 Cukup',D:'👍 Perlu Perbaikan',E:'💪 Terus Berlatih!'};
+  document.getElementById('eval-skor-big').textContent=pct+'%';
+  document.getElementById('eval-grade').textContent=`Nilai: ${grade} · ${evalSkor}/${evalData.length} Benar`;
+  document.getElementById('eval-badge').textContent=badges[grade];
+  document.getElementById('eval-result').style.display='block';
+  pageDone[6]=true;updateProg();
+  document.getElementById('eval-result').scrollIntoView({behavior:'smooth'});
+}
+
+// ═══════════════════════════════════════════
+//   REFLEKSI
+// ═══════════════════════════════════════════
+function renderRefleksiTP(){
+  document.getElementById('refleksi-tp').innerHTML=tpData.map((tp,i)=>`
+    <div style="margin-bottom:14px;padding:14px;background:#F8F9FC;border-radius:12px;border:1px solid var(--border)">
+      <div style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:8px">${i+1}. ${tp.t}</div>
+      <div class="star-row" id="sr-${i}">
+        ${[1,2,3,4,5].map(n=>`<span class="star-item" onclick="rateStar(${i},${n})" id="st-${i}-${n}">★</span>`).join('')}
+      </div>
+    </div>`).join('');
+}
+function rateStar(tp,val){
+  for(let n=1;n<=5;n++){
+    const s=document.getElementById('st-'+tp+'-'+n);
+    n<=val?s.classList.add('lit'):s.classList.remove('lit');
+  }
+}
+function renderPenilaianDiri(){
+  document.getElementById('penilaian-diri').innerHTML=penilaianItems.map((p,i)=>`
+    <div class="penilaian-item">
+      <p>${p.t}</p>
+      <div class="peni-opts">${p.opts.map((o,j)=>`
+        <button class="peni-opt" id="po-${i}-${j}" onclick="choosePeni(${i},${j})">${o}</button>`).join('')}
+      </div>
+    </div>`).join('');
+}
+function choosePeni(i,j){
+  const opts=document.querySelectorAll('[id^="po-'+i+'-"]');
+  opts.forEach(o=>o.classList.remove('chosen'));
+  document.getElementById('po-'+i+'-'+j).classList.add('chosen');
+}
+
+// ═══════════════════════════════════════════
+//   REKAP
+// ═══════════════════════════════════════════
+function showRekap(){
+  const nm=document.getElementById('inp-nama').value||'Siswa';
+  const sek=document.getElementById('inp-sekolah').value||'';
+  document.getElementById('rekap-nm').textContent=nm+(sek?' · '+sek:'');
+  const done=pageDone.filter(Boolean).length;
+  const pct=Math.round(done/8*100);
+  const badges={0:'🌱 Baru Mulai',25:'🔎 Penjelajah Muda',50:'⭐ Pelajar Aktif',75:'🏅 Siswa Berprestasi',88:'🥇 Hampir Sempurna',100:'🏆 Juara Belajar!'};
+  const lvl=Object.keys(badges).reverse().find(k=>pct>=parseInt(k))||0;
+  document.getElementById('rekap-badge-txt').textContent=badges[lvl];
+  const items=[
+    {lbl:'CP & Tujuan',ico:'🎯',done:pageDone[0]},
+    {lbl:'Materi',ico:'📖',done:pageDone[1]},
+    {lbl:'Profesi',ico:'👷',done:pageDone[2]},
+    {lbl:'Ekonomi',ico:'💰',done:pageDone[3]},
+    {lbl:'Kuis',ico:'🎮',done:pageDone[4]},
+    {lbl:'Latihan',ico:'✏️',done:pageDone[5]},
+    {lbl:'Evaluasi',ico:'📝',done:pageDone[6]},
+    {lbl:'Refleksi',ico:'🌟',done:pageDone[7]},
+  ];
+  document.getElementById('rekap-items').innerHTML=items.map(it=>`
+    <div class="rekap-item" style="border-color:${it.done?'var(--teal)':'var(--border)'};background:${it.done?'#F0FDF9':'#FAFBFF'}">
+      <div class="ri-ico">${it.done?'✅':it.ico}</div>
+      <div class="ri-lbl" style="color:${it.done?'var(--teal)':'var(--muted)'}">${it.lbl}</div>
+    </div>`).join('');
+  document.getElementById('rekap-section').style.display='block';
+  document.getElementById('rekap-section').scrollIntoView({behavior:'smooth'});
+}
+
+// ═══════════════════════════════════════════
+//   TOAST
+// ═══════════════════════════════════════════
+function toast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),2800);
+}
+</script>
+</body>
+</html>
